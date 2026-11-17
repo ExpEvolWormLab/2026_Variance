@@ -20,34 +20,44 @@ length_lst = unlist(lapply(lst_all,length))
 cat(sum(length_lst==11), "movies with track statistics of", length(lst_all), "\n")
 
 lst_all_complet= lst_all[length_lst==11]
-x=lst_all_complet[[1]]
+#x=lst_all_complet[[1]]
 tracks=list();movies=list();k=0
 for(x in lst_all_complet){
   k=k+1
-  ts <- 
+  ts <- x$trackStats
   # remove NA
   ts = ts[!is.na(ts$area.F) & !is.na(ts$persistence) & ts$persistence > 0, ]
   if (nrow(ts) >= 2){
     # Remove first 5 mn
     t_end <- max(ts$trackStartTime + ts$persistence, na.rm = TRUE)
-    tracks[[k]] = x$trackStats[,c("area.F","area.F.var","length.F",'width.F','persistence',"trackStartTime")]
-    w_mean = sum(x$trackStats$area.F*x$trackStats$persistence,na.rm=TRUE)/sum(x$trackStats$persistence,na.rm=TRUE)
-    r <- x$trackStats$area.F / w_mean
+    tracks[[k]] = ts[,c("area.F","area.F.var","length.F",'width.F','persistence',"trackStartTime")]
+    w_mean = weighted.mean(ts$area.F,ts$persistence)
+    r <- ts$area.F / w_mean
     small <- r < 0.65; big <- r > 1.5; core <- !small & !big
-    core_w_mean = sum(x$trackStats$area.F[core]*x$trackStats$persistence[core],na.rm=TRUE)/sum(x$trackStats$persistence[core],na.rm=TRUE)
+    temp.weighted_mean.core = weighted.mean(ts$area.F[core],ts$persistence[core])
     
-    movies[[k]] <- data.frame(file_id = x$file_base, N_tracks_pass = nrow(x$trackStats), n_tracks_used = length(na.omit(x$trackStats$area.F)),
+    movies[[k]] <- data.frame(file_id = x$file_base, N_tracks_pass = nrow(x$trackStats), n_tracks_used = nrow(ts),
                               T_movie = t_end, n_alive = sum(x$trackStats$persistence) / t_end,                      # mean number of tracks alive at one time, the number of worms seen at once
-                              area.F = mean(x$trackStats$area.F, na.rm = TRUE), area.F.var = mean(x$trackStats$area.F.var, na.rm = TRUE),   # mean track and within track variance
+                              area.F = mean(ts$area.F, na.rm = TRUE),
+                              area.F.var = mean(ts$area.F.var, na.rm = TRUE),   # mean track and within track variance
+                              var_area.F=var(ts$area.F),
                               weighted_mean = w_mean,                                       # duration-weighted mean track sizes
-                              weighted_mean_core = core_w_mean,                             # duration-weighted mean track sizes / without the tails
-                              lnsd_mad = log(wmadsd(la, w)),                                # dispersion: ln robust SD of ln size, all tracks, duration-weighted
-                              lnsd_mad_core = log(wmadsd(la[core], w[core])),               # same without the small and the large class
-                              lnsd_core = 0.5 * log(sum(w[core] * (la[core] - lmean)^2) / sum(w[core])),   # ln ordinary SD of ln size, core tracks
-                              lnvar_mad_raw = 2 * log(wmadsd(a, w)),                        # ln robust variance of size on the mm2 scale (for the scaling analysis)
-                              frac_small = sum(w[small]) / sum(w), frac_big = sum(w[big]) / sum(w),      # share of tracked time in each tail
-                              within_var_core = sum(w[core] * ts$area.F.var[core], na.rm = TRUE) / sum(w[core & !is.na(ts$area.F.var)]),
-                              length_median = wq(ts$length.F[!is.na(ts$length.F)], w[!is.na(ts$length.F)], 0.5), width_median = wq(ts$width.F[!is.na(ts$width.F)], w[!is.na(ts$width.F)], 0.5))
+                              mean_core = mean(ts$area.F[core]),
+                              var_area.F.core=var(ts$area.F[core]),
+                              weighted_mean_core = weighted.mean(ts$area.F[core],ts$persistence[core]),    # duration-weighted mean track sizes / without the tails
+                              weighted_var_area_core = weighted.mean((ts$area.F[core] -temp.weighted_mean.core)^2, ts$persistence[core]), # weighted variance core
+                              weighted_var_area = weighted.mean((ts$area.F - w_mean)^2, ts$persistence), # weighted variance all
+                              frac_small = sum(ts$persistence[small]) / sum(ts$persistence), frac_big = sum(ts$persistence[big]) / sum(ts$persistence),      # share of tracked time in each tail
+                              within_var_core = weighted.mean(ts$area.F.var[core],ts$persistence[core],na.rm=TRUE),
+                              length_mean = mean(ts$length.F),
+                              width_mean = mean(ts$width.F),
+                              width_mean_core = mean(ts$width.F[core]),
+                              length_mean_core = mean(ts$length.F[core]),
+                              weighted.length_mean = weighted.mean(ts$length.F,ts$persistence),
+                              weighted.width_mean = weighted.mean(ts$width.F,ts$persistence),
+                              weighted.width_mean_core = weighted.mean(ts$width.F[core],ts$persistence[core]),
+                              weighted.length_mean_core = weighted.mean(ts$width.F[core],ts$persistence[core]),
+                              )
     
     
   }
