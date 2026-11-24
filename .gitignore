@@ -3,3 +3,5 @@
 .RData
 .Ruserdata
 data/Raw_extracted_data.RData
+/data
+output/tracks_size.rds
