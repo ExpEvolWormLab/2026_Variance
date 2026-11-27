@@ -5,3 +5,5 @@
 data/Raw_extracted_data.RData
 /data
 output/tracks_size.rds
+GridLMM_results_mixed_perCHR_population
+GridLMM_results_mixed_perCHR
