@@ -22,7 +22,7 @@ for(env_label in c("NGM","NaCl")){
     # concatenate all the CHR
     all_GWAS.temp=NULL
     for(i in c("I","II","III","IV","V","X")){
-      temp.file=read.table(paste0("GridLMM_results_mixed_perCHR_pruned/gwas_results_",traitJ,"_CHR_",i,"_",env_label,".txt"),h=TRUE)
+      temp.file=read.table(paste0("GridLMM_results_mixed_perCHR_pruned_population/gwas_results_",traitJ,"_CHR_",i,"_",env_label,".txt"),h=TRUE)
       max_beta= max(tstrsplit(names(temp.file),"beta.")[[2]],na.rm=TRUE)
       all_GWAS.temp=rbind(all_GWAS.temp,temp.file[,c("X_ID",paste0("beta.",max_beta),"p_value_REML")])
     }
@@ -38,7 +38,7 @@ for(env_label in c("NGM","NaCl")){
     
     data_manhattan=subset(data_manhattan,CHR!=7)
     
-    pdf(paste0("plots_mapping/04A/Manhattan_GWAS_Trait_",traitJ,"_",env_label,".pdf"),w=10)
+    pdf(paste0("plots_mapping/04B/Manhattan_GWAS_Trait_",traitJ,"_",env_label,".pdf"),w=10)
     manhattan(data_manhattan, chr="CHR", bp="BP", snp="SNP", p="P" ,logp=FALSE,
               highlight=data_manhattan$SNP[data_manhattan$is_sign],cex=.6,suggestiveline=-log10(0.2),genomewideline= -log10(0.3))
     abline(h=-log10(0.05),col="red")
@@ -53,5 +53,5 @@ for(env_label in c("NGM","NaCl")){
   }
 }
 dim(all_GWAS)
-save(list=c("all_GWAS"),file='RData/04A_All_Gwas.RData')
+save(list=c("all_GWAS"),file='RData/04B_All_Gwas.RData')
 
