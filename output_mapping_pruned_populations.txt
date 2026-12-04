@@ -1,13 +1,6 @@
          used (Mb) gc trigger (Mb) max used (Mb)
-Ncells 300467 16.1     707682 37.8   492918 26.4
-Vcells 521929  4.0    8388608 64.0  1973577 15.1
-
-   *****       ***   vcfR   ***       *****
-   This is vcfR 1.15.0 
-     browseVignettes('vcfR') # Documentation
-     citation('vcfR') # Citation
-   *****       *****      *****       *****
-
+Ncells 301456 16.1     707682 37.8   494254 26.4
+Vcells 523509  4.0    8388608 64.0  1973577 15.1
 Scanning file to determine attributes.
 File attributes:
   meta lines: 12
@@ -46,7 +39,7 @@ Summary check:
 	Initial:  1881 SNPs 
 	Final:  1881  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 3.46  seconds 
+Completed! Time = 1.868  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -158,7 +151,7 @@ Summary check:
 	Initial:  1638 SNPs 
 	Final:  1638  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 1.607  seconds 
+Completed! Time = 0.81  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -268,7 +261,7 @@ Summary check:
 	Initial:  1758 SNPs 
 	Final:  1758  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 2.404  seconds 
+Completed! Time = 0.831  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -382,7 +375,7 @@ Summary check:
 	Initial:  1808 SNPs 
 	Final:  1808  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 2.177  seconds 
+Completed! Time = 0.879  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -499,7 +492,7 @@ Summary check:
 	Initial:  1532 SNPs 
 	Final:  1532  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 1.546  seconds 
+Completed! Time = 0.791  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -607,7 +600,7 @@ Summary check:
 	Initial:  1945 SNPs 
 	Final:  1945  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 3.338  seconds 
+Completed! Time = 1.228  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -722,7 +715,7 @@ Summary check:
 	Initial:  1881 SNPs 
 	Final:  1881  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 2.359  seconds 
+Completed! Time = 0.884  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -809,7 +802,7 @@ Summary check:
 	Initial:  1638 SNPs 
 	Final:  1638  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 1.611  seconds 
+Completed! Time = 0.831  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -911,7 +904,7 @@ Summary check:
 	Initial:  1758 SNPs 
 	Final:  1758  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 2.638  seconds 
+Completed! Time = 0.825  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -1006,7 +999,7 @@ Summary check:
 	Initial:  1808 SNPs 
 	Final:  1808  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 2.126  seconds 
+Completed! Time = 1.001  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -1114,7 +1107,7 @@ Summary check:
 	Initial:  1532 SNPs 
 	Final:  1532  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 1.169  seconds 
+Completed! Time = 0.88  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -1215,7 +1208,7 @@ Summary check:
 	Initial:  1945 SNPs 
 	Final:  1945  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 2.669  seconds 
+Completed! Time = 1.144  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -1310,7 +1303,7 @@ Summary check:
 	Initial:  1881 SNPs 
 	Final:  1881  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 2.725  seconds 
+Completed! Time = 1.007  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -1383,7 +1376,7 @@ Summary check:
 	Initial:  1638 SNPs 
 	Final:  1638  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 2.798  seconds 
+Completed! Time = 0.884  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -1462,7 +1455,7 @@ Summary check:
 	Initial:  1758 SNPs 
 	Final:  1758  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 1.693  seconds 
+Completed! Time = 0.967  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -1536,7 +1529,7 @@ Summary check:
 	Initial:  1808 SNPs 
 	Final:  1808  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 2.459  seconds 
+Completed! Time = 0.941  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -1610,7 +1603,7 @@ Summary check:
 	Initial:  1532 SNPs 
 	Final:  1532  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 1.408  seconds 
+Completed! Time = 0.858  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
@@ -1684,7 +1677,7 @@ Summary check:
 	Initial:  1945 SNPs 
 	Final:  1945  SNPs ( 0  SNPs removed) 
  
-Completed! Time = 2.047  seconds 
+Completed! Time = 1.143  seconds 
 [1] "Estimating h2_start via null model"
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"

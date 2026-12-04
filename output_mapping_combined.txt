@@ -1,0 +1,1237 @@
+         used (Mb) gc trigger (Mb) max used (Mb)
+Ncells 301456 16.1     707682 37.8   494254 26.4
+Vcells 523509  4.0    8388608 64.0  1973577 15.1
+[1] "ln_area.F"
+[1] "I"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1881 
+
+Missing data check: 
+	Total SNPs: 1881 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1881  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1881 SNPs 
+	Final:  1881  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 1.312  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 15"
+[1] "step_size: 0.00390625, num_to_test: 1"
+[1] "step_size: 0.001953125, num_to_test: 13"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "GridLMM_posterior h2s:"
+     pop_label  date_str
+[1,] 0.3398438 0.1679688
+[1] "step: 1, num_h2s: 1, num active: 26311"
+[1] "step: 2, num_h2s: 8, num active: 26311"
+[1] "step: 3, num_h2s: 3, num active: 47"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 4"
+[1] "step_size: 0.00390625, num_to_test: 15"
+[1] "step_size: 0.00390625, num_to_test: 1"
+[1] "step_size: 0.001953125, num_to_test: 16"
+[1] "step_size: 0.001953125, num_to_test: 4"
+[1] "GridLMM_posterior h2s:"
+     pop_label  date_str
+[1,] 0.3046875 0.1699219
+[1] "step: 1, num_h2s: 1, num active: 26311"
+[1] "step: 2, num_h2s: 8, num active: 26311"
+[1] "step: 3, num_h2s: 3, num active: 60"
+[1] "II"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1638 
+
+Missing data check: 
+	Total SNPs: 1638 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1638  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1638 SNPs 
+	Final:  1638  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.873  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 3"
+[1] "step_size: 0.015625, num_to_test: 13"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 3"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.001953125, num_to_test: 13"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "GridLMM_posterior h2s:"
+     pop_label  date_str
+[1,] 0.3183594 0.1699219
+[1] "step: 1, num_h2s: 1, num active: 69880"
+[1] "step: 2, num_h2s: 8, num active: 69880"
+[1] "step: 3, num_h2s: 6, num active: 94"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 3"
+[1] "step_size: 0.0625, num_to_test: 13"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 3"
+[1] "step_size: 0.001953125, num_to_test: 16"
+[1] "step_size: 0.001953125, num_to_test: 4"
+[1] "GridLMM_posterior h2s:"
+     pop_label  date_str
+[1,] 0.2851562 0.1699219
+[1] "step: 1, num_h2s: 1, num active: 69880"
+[1] "step: 2, num_h2s: 8, num active: 69880"
+[1] "step: 3, num_h2s: 3, num active: 128"
+[1] "III"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1758 
+
+Missing data check: 
+	Total SNPs: 1758 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1758  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1758 SNPs 
+	Final:  1758  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.982  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 15"
+[1] "step_size: 0.00390625, num_to_test: 8"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 13"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "GridLMM_posterior h2s:"
+     pop_label  date_str
+[1,] 0.3339844 0.1640625
+[1] "step: 1, num_h2s: 1, num active: 56179"
+[1] "step: 2, num_h2s: 8, num active: 56179"
+[1] "step: 3, num_h2s: 9, num active: 112"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 3"
+[1] "step_size: 0.03125, num_to_test: 13"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 13"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 1"
+[1] "step_size: 0.001953125, num_to_test: 15"
+[1] "step_size: 0.001953125, num_to_test: 4"
+[1] "GridLMM_posterior h2s:"
+     pop_label  date_str
+[1,] 0.2949219 0.1679688
+[1] "step: 1, num_h2s: 1, num active: 56179"
+[1] "step: 2, num_h2s: 8, num active: 56179"
+[1] "step: 3, num_h2s: 6, num active: 313"
+[1] "IV"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1808 
+
+Missing data check: 
+	Total SNPs: 1808 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1808  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1808 SNPs 
+	Final:  1808  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 1.348  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 3"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 15"
+[1] "step_size: 0.00390625, num_to_test: 1"
+[1] "step_size: 0.001953125, num_to_test: 13"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "GridLMM_posterior h2s:"
+     pop_label date_str
+[1,] 0.3359375 0.171875
+[1] "step: 1, num_h2s: 1, num active: 45793"
+[1] "step: 2, num_h2s: 8, num active: 45793"
+[1] "step: 3, num_h2s: 3, num active: 22"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 16"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "GridLMM_posterior h2s:"
+     pop_label date_str
+[1,] 0.3046875 0.171875
+[1] "step: 1, num_h2s: 1, num active: 45793"
+[1] "step: 2, num_h2s: 8, num active: 45793"
+[1] "step: 3, num_h2s: 3, num active: 113"
+[1] "V"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1532 
+
+Missing data check: 
+	Total SNPs: 1532 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1532  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1532 SNPs 
+	Final:  1532  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.926  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 4"
+[1] "step_size: 0.00390625, num_to_test: 15"
+[1] "step_size: 0.00390625, num_to_test: 1"
+[1] "step_size: 0.001953125, num_to_test: 13"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "GridLMM_posterior h2s:"
+     pop_label  date_str
+[1,] 0.3242188 0.1699219
+[1] "step: 1, num_h2s: 1, num active: 91261"
+[1] "step: 2, num_h2s: 8, num active: 91261"
+[1] "step: 3, num_h2s: 6, num active: 45"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 3"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 3"
+[1] "step_size: 0.015625, num_to_test: 13"
+[1] "step_size: 0.015625, num_to_test: 1"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 1"
+[1] "step_size: 0.001953125, num_to_test: 15"
+[1] "step_size: 0.001953125, num_to_test: 4"
+[1] "GridLMM_posterior h2s:"
+     pop_label  date_str
+[1,] 0.2890625 0.1738281
+[1] "step: 1, num_h2s: 1, num active: 91261"
+[1] "step: 2, num_h2s: 8, num active: 91261"
+[1] "step: 3, num_h2s: 6, num active: 102"
+[1] "X"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1945 
+
+Missing data check: 
+	Total SNPs: 1945 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1945  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1945 SNPs 
+	Final:  1945  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.946  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 15"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.00390625, num_to_test: 8"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 13"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "GridLMM_posterior h2s:"
+     pop_label  date_str
+[1,] 0.3261719 0.1738281
+[1] "step: 1, num_h2s: 1, num active: 26549"
+[1] "step: 2, num_h2s: 8, num active: 26549"
+[1] "step: 3, num_h2s: 3, num active: 71"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 3"
+[1] "step_size: 0.03125, num_to_test: 13"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 15"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 1"
+[1] "step_size: 0.001953125, num_to_test: 15"
+[1] "step_size: 0.001953125, num_to_test: 4"
+[1] "GridLMM_posterior h2s:"
+     pop_label  date_str
+[1,]  0.296875 0.1738281
+[1] "step: 1, num_h2s: 1, num active: 26549"
+[1] "step: 2, num_h2s: 8, num active: 26549"
+[1] "step: 3, num_h2s: 3, num active: 51"
+[1] "ln_var_area.F"
+[1] "I"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1881 
+
+Missing data check: 
+	Total SNPs: 1881 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1881  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1881 SNPs 
+	Final:  1881  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 1.028  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 8"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 13"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "GridLMM_posterior h2s:"
+     pop_label date_str
+[1,] 0.4492188  0.09375
+[1] "step: 1, num_h2s: 1, num active: 26311"
+[1] "step: 2, num_h2s: 8, num active: 26311"
+[1] "step: 3, num_h2s: 3, num active: 73"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 16"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 3"
+[1] "GridLMM_posterior h2s:"
+     pop_label date_str
+[1,]  0.421875  0.09375
+[1] "step: 1, num_h2s: 1, num active: 26311"
+[1] "step: 2, num_h2s: 8, num active: 26311"
+[1] "step: 3, num_h2s: 3, num active: 47"
+[1] "II"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1638 
+
+Missing data check: 
+	Total SNPs: 1638 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1638  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1638 SNPs 
+	Final:  1638  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.867  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 3"
+[1] "step_size: 0.0625, num_to_test: 3"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 4"
+[1] "step_size: 0.0078125, num_to_test: 15"
+[1] "step_size: 0.0078125, num_to_test: 1"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.001953125, num_to_test: 8"
+[1] "step_size: 0.001953125, num_to_test: 4"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.4628906 0.08789062
+[1] "step: 1, num_h2s: 1, num active: 69880"
+[1] "step: 2, num_h2s: 8, num active: 69880"
+[1] "step: 3, num_h2s: 6, num active: 2376"
+[1] "step: 4, num_h2s: 3, num active: 368"
+[1] "step: 5, num_h2s: 3, num active: 38"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 15"
+[1] "step_size: 0.03125, num_to_test: 1"
+[1] "step_size: 0.015625, num_to_test: 13"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.0078125, num_to_test: 1"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 3"
+[1] "step_size: 0.001953125, num_to_test: 16"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 3"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.4335938 0.09179688
+[1] "step: 1, num_h2s: 1, num active: 69880"
+[1] "step: 2, num_h2s: 8, num active: 69880"
+[1] "step: 3, num_h2s: 6, num active: 2231"
+[1] "step: 4, num_h2s: 3, num active: 376"
+[1] "step: 5, num_h2s: 3, num active: 103"
+[1] "III"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1758 
+
+Missing data check: 
+	Total SNPs: 1758 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1758  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1758 SNPs 
+	Final:  1758  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.844  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 3"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 8"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 15"
+[1] "step_size: 0.001953125, num_to_test: 1"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.4316406 0.09179688
+[1] "step: 1, num_h2s: 1, num active: 56179"
+[1] "step: 2, num_h2s: 8, num active: 56179"
+[1] "step: 3, num_h2s: 6, num active: 47"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 16"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 3"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.4023438 0.09570312
+[1] "step: 1, num_h2s: 1, num active: 56179"
+[1] "step: 2, num_h2s: 8, num active: 56179"
+[1] "step: 3, num_h2s: 6, num active: 30"
+[1] "IV"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1808 
+
+Missing data check: 
+	Total SNPs: 1808 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1808  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1808 SNPs 
+	Final:  1808  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.889  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 15"
+[1] "step_size: 0.001953125, num_to_test: 1"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.4433594 0.09179688
+[1] "step: 1, num_h2s: 1, num active: 45793"
+[1] "step: 2, num_h2s: 8, num active: 45793"
+[1] "step: 3, num_h2s: 3, num active: 293"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 16"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,]   0.40625 0.09570312
+[1] "step: 1, num_h2s: 1, num active: 45793"
+[1] "step: 2, num_h2s: 8, num active: 45793"
+[1] "step: 3, num_h2s: 6, num active: 326"
+[1] "V"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1532 
+
+Missing data check: 
+	Total SNPs: 1532 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1532  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1532 SNPs 
+	Final:  1532  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.843  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 3"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 15"
+[1] "GridLMM_posterior h2s:"
+     pop_label date_str
+[1,] 0.4257812  0.09375
+[1] "step: 1, num_h2s: 1, num active: 91261"
+[1] "step: 2, num_h2s: 8, num active: 91261"
+[1] "step: 3, num_h2s: 6, num active: 43"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 3"
+[1] "step_size: 0.015625, num_to_test: 13"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 1"
+[1] "step_size: 0.001953125, num_to_test: 15"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 3"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.3945312 0.09765625
+[1] "step: 1, num_h2s: 1, num active: 91261"
+[1] "step: 2, num_h2s: 8, num active: 91261"
+[1] "step: 3, num_h2s: 6, num active: 19"
+[1] "X"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1945 
+
+Missing data check: 
+	Total SNPs: 1945 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1945  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1945 SNPs 
+	Final:  1945  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 1.473  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 4"
+[1] "step_size: 0.03125, num_to_test: 15"
+[1] "step_size: 0.03125, num_to_test: 1"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 15"
+[1] "step_size: 0.00390625, num_to_test: 1"
+[1] "step_size: 0.001953125, num_to_test: 8"
+[1] "step_size: 0.001953125, num_to_test: 3"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.4550781 0.08984375
+[1] "step: 1, num_h2s: 1, num active: 26549"
+[1] "step: 2, num_h2s: 8, num active: 26549"
+[1] "step: 3, num_h2s: 3, num active: 894"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 3"
+[1] "step_size: 0.015625, num_to_test: 13"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 3"
+[1] "step_size: 0.001953125, num_to_test: 16"
+[1] "step_size: 0.001953125, num_to_test: 4"
+[1] "GridLMM_posterior h2s:"
+     pop_label date_str
+[1,] 0.4238281  0.09375
+[1] "step: 1, num_h2s: 1, num active: 26549"
+[1] "step: 2, num_h2s: 8, num active: 26549"
+[1] "step: 3, num_h2s: 3, num active: 458"
+[1] "ln_CV2_area"
+[1] "I"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1881 
+
+Missing data check: 
+	Total SNPs: 1881 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1881  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1881 SNPs 
+	Final:  1881  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 1.011  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.125, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 3"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 3"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 8"
+[1] "step_size: 0.001953125, num_to_test: 8"
+[1] "step_size: 0.001953125, num_to_test: 3"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.5058594 0.04882812
+[1] "step: 1, num_h2s: 1, num active: 26311"
+[1] "step: 2, num_h2s: 8, num active: 26311"
+[1] "step: 3, num_h2s: 3, num active: 27"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.125, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 3"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 3"
+[1] "step_size: 0.001953125, num_to_test: 16"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 3"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.4570312 0.05273438
+[1] "step: 1, num_h2s: 1, num active: 26311"
+[1] "step: 2, num_h2s: 8, num active: 26311"
+[1] "step: 3, num_h2s: 6, num active: 21"
+[1] "II"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1638 
+
+Missing data check: 
+	Total SNPs: 1638 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1638  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1638 SNPs 
+	Final:  1638  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.794  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.125, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 3"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 15"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.00390625, num_to_test: 8"
+[1] "step_size: 0.00390625, num_to_test: 3"
+[1] "step_size: 0.00390625, num_to_test: 3"
+[1] "step_size: 0.001953125, num_to_test: 15"
+[1] "step_size: 0.001953125, num_to_test: 1"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.5214844 0.04492188
+[1] "step: 1, num_h2s: 1, num active: 69880"
+[1] "step: 2, num_h2s: 8, num active: 69880"
+[1] "step: 3, num_h2s: 3, num active: 2677"
+[1] "step: 4, num_h2s: 3, num active: 512"
+[1] "step: 5, num_h2s: 3, num active: 234"
+[1] "step: 6, num_h2s: 3, num active: 1"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.125, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 13"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 3"
+[1] "step_size: 0.001953125, num_to_test: 16"
+[1] "step_size: 0.001953125, num_to_test: 4"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.4707031 0.05078125
+[1] "step: 1, num_h2s: 1, num active: 69880"
+[1] "step: 2, num_h2s: 8, num active: 69880"
+[1] "step: 3, num_h2s: 6, num active: 2346"
+[1] "step: 4, num_h2s: 3, num active: 1023"
+[1] "step: 5, num_h2s: 3, num active: 235"
+[1] "step: 6, num_h2s: 3, num active: 44"
+[1] "III"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1758 
+
+Missing data check: 
+	Total SNPs: 1758 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1758  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1758 SNPs 
+	Final:  1758  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.779  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.125, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 3"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 3"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.00390625, num_to_test: 8"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 8"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.4960938 0.04882812
+[1] "step: 1, num_h2s: 1, num active: 56179"
+[1] "step: 2, num_h2s: 8, num active: 56179"
+[1] "step: 3, num_h2s: 3, num active: 138"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.125, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 3"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 1"
+[1] "step_size: 0.001953125, num_to_test: 15"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 3"
+[1] "GridLMM_posterior h2s:"
+     pop_label  date_str
+[1,] 0.4453125 0.0546875
+[1] "step: 1, num_h2s: 1, num active: 56179"
+[1] "step: 2, num_h2s: 8, num active: 56179"
+[1] "step: 3, num_h2s: 3, num active: 42"
+[1] "IV"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1808 
+
+Missing data check: 
+	Total SNPs: 1808 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1808  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1808 SNPs 
+	Final:  1808  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.891  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.125, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 3"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 8"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 15"
+[1] "step_size: 0.001953125, num_to_test: 1"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.5078125 0.04882812
+[1] "step: 1, num_h2s: 1, num active: 45793"
+[1] "step: 2, num_h2s: 8, num active: 45793"
+[1] "step: 3, num_h2s: 3, num active: 261"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.125, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 3"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.0078125, num_to_test: 3"
+[1] "step_size: 0.00390625, num_to_test: 16"
+[1] "step_size: 0.00390625, num_to_test: 3"
+[1] "step_size: 0.00390625, num_to_test: 1"
+[1] "step_size: 0.001953125, num_to_test: 15"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 3"
+[1] "GridLMM_posterior h2s:"
+     pop_label  date_str
+[1,] 0.4570312 0.0546875
+[1] "step: 1, num_h2s: 1, num active: 45793"
+[1] "step: 2, num_h2s: 8, num active: 45793"
+[1] "step: 3, num_h2s: 3, num active: 303"
+[1] "V"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1532 
+
+Missing data check: 
+	Total SNPs: 1532 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1532  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1532 SNPs 
+	Final:  1532  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.703  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.125, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 3"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.001953125, num_to_test: 8"
+[1] "step_size: 0.001953125, num_to_test: 3"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.4863281 0.04882812
+[1] "step: 1, num_h2s: 1, num active: 91261"
+[1] "step: 2, num_h2s: 8, num active: 91261"
+[1] "step: 3, num_h2s: 6, num active: 44"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.125, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 13"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 15"
+[1] "step_size: 0.0078125, num_to_test: 1"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.001953125, num_to_test: 16"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "GridLMM_posterior h2s:"
+     pop_label  date_str
+[1,]    0.4375 0.0546875
+[1] "step: 1, num_h2s: 1, num active: 91261"
+[1] "step: 2, num_h2s: 8, num active: 91261"
+[1] "step: 3, num_h2s: 6, num active: 101"
+[1] "X"
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1945 
+
+Missing data check: 
+	Total SNPs: 1945 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1945  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1945 SNPs 
+	Final:  1945  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 1.222  seconds 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.125, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 3"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 8"
+[1] "step_size: 0.001953125, num_to_test: 8"
+[1] "step_size: 0.001953125, num_to_test: 3"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.5058594 0.04882812
+[1] "step: 1, num_h2s: 1, num active: 26549"
+[1] "step: 2, num_h2s: 8, num active: 26549"
+[1] "step: 3, num_h2s: 3, num active: 720"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 3"
+[1] "step_size: 0.25, num_to_test: 4"
+[1] "step_size: 0.125, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 2"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 2"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 2"
+[1] "step_size: 0.015625, num_to_test: 3"
+[1] "step_size: 0.0078125, num_to_test: 13"
+[1] "step_size: 0.0078125, num_to_test: 2"
+[1] "step_size: 0.00390625, num_to_test: 13"
+[1] "step_size: 0.00390625, num_to_test: 2"
+[1] "step_size: 0.001953125, num_to_test: 16"
+[1] "step_size: 0.001953125, num_to_test: 2"
+[1] "GridLMM_posterior h2s:"
+     pop_label   date_str
+[1,] 0.4609375 0.05273438
+[1] "step: 1, num_h2s: 1, num active: 26549"
+[1] "step: 2, num_h2s: 8, num active: 26549"
+[1] "step: 3, num_h2s: 3, num active: 160"

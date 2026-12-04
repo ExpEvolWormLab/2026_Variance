@@ -65,13 +65,13 @@ for(traitID in vect_P_traits){
     gwas.NGM.CHR = GridLMM_GWAS(formula = y ~ 1 + logD + rel_humidity + temperature + population + (1|date_str) + (1|pop_label) + (1|session_id),
                             test_formula = ~1, reduced_formula = ~0,
                             data = all_data_genotyped_NGM, X = genotype_matrix_CHR[,is.NA==0],
-                            X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 15 ,method = 'REML')
+                            X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 1 ,method = 'REML')
     
     
     gwas.NaCl.CHR = GridLMM_GWAS(formula = y ~ 1 +logD + rel_humidity + temperature + population + (1|date_str) + (1|pop_label) + (1|session_id),
                              test_formula = ~1, reduced_formula = ~0,
                              data = all_data_genotyped_NaCl, X = genotype_matrix_CHR[,is.NA==0],
-                             X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 15 ,method = 'REML')
+                             X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 1 ,method = 'REML')
     
     NGM_results <- (gwas.NGM.CHR$results)
     write.table(NGM_results,paste0("GridLMM_results_mixed_perCHR_pruned_population/gwas_results_",traitID,"_CHR_",chrID,"_NGM.txt"),quote=FALSE,row.names=FALSE)
