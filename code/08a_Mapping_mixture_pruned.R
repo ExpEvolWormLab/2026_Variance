@@ -1,4 +1,16 @@
 rm(list=ls());gc()
+## Parallelize independent GWAS, not the SNP tests inside each GWAS.
+## Set GWAS_CORES=32 before running the script to use all 32 cores.
+n.cores=as.integer(Sys.getenv("GWAS_CORES","16"))
+stopifnot(length(n.cores)==1,!is.na(n.cores),n.cores>=1)
+if(.Platform$OS.type=="windows" && n.cores>1){
+  warning("mclapply requires Linux/macOS; using one core")
+  n.cores=1L
+}
+## Avoid nested BLAS/OpenMP threads when running several GridLMM models.
+Sys.setenv(OMP_NUM_THREADS="1",OPENBLAS_NUM_THREADS="1",MKL_NUM_THREADS="1",
+           VECLIB_MAXIMUM_THREADS="1",BLIS_NUM_THREADS="1",OMP_THREAD_LIMIT="1")
+library(parallel)
 library(vcfR)
 #library(ggplot2)
 #install.packages("~/Downloads/rutilstimflutre-0.170.0.tar.gz")
@@ -7,6 +19,11 @@ library(vcfR)
 #devtools::install_github('deruncie/GridLMM')
 library(GridLMM)
 library(data.table)
+setDTthreads(1)
+if(requireNamespace("RhpcBLASctl",quietly=TRUE)){
+  RhpcBLASctl::blas_set_num_threads(1)
+  RhpcBLASctl::omp_set_num_threads(1)
+}
 #library(matrixStats)
 #library(performance)
 #library(lme4)
@@ -89,45 +106,119 @@ summary_mapping=do.call(rbind,summary_mapping)
 write.table(summary_mapping,file.path(outdir,"mapping_sample_counts.tsv"),sep="\t",quote=FALSE,row.names=FALSE)
 print(summary_mapping)
 
-## Reduced the pruned genotype matrix
+## Calculate the LOCO GRM and keep the SNPs without NA once per chromosome
+vect_CHR=c("I","II","III","IV","V","X")
+list_GRM_CHR=list();list_genotype_CHR=list()
+for(chrID in vect_CHR){
+  genotype_matrix_CHR = genotype_matrix[,CHR_genotype_matrix==chrID,drop=FALSE]
+  CHR_genotype_matrix_pruned_CHR=genotype_pruned_matrix[,!CHR_genotype_matrix_pruned==chrID,drop=FALSE]
+  GRM_CHR <- Gmatrix(CHR_genotype_matrix_pruned_CHR, method="VanRaden")/2
+  is.NA=colSums(is.na(genotype_matrix_CHR))
+  list_genotype_CHR[[chrID]]=genotype_matrix_CHR[,is.NA==0,drop=FALSE]
+  list_GRM_CHR[[chrID]]=GRM_CHR
+}
+rm(genotype_pruned_08,genotype_matrix_CHR,CHR_genotype_matrix_pruned_CHR,GRM_CHR)
+gc()
 
+## Prepare the data once for each trait and environment
+## The standardization and the movies kept are the same as in the serial script.
+list_data=list()
 for(traitID in vect_P_traits){
-  print(traitID)
-  data_NGM=droplevels(subset(all_data_genotyped_NGM,is.finite(all_data_genotyped_NGM[,traitID])))
-  data_NaCl=droplevels(subset(all_data_genotyped_NaCl,is.finite(all_data_genotyped_NaCl[,traitID])))
-  data_NGM$y=data_NGM[,traitID]
-  data_NaCl$y=data_NaCl[,traitID]
-
-  map_NGM=nrow(data_NGM)>1 && length(unique(data_NGM$pop_label))>1 && is.finite(sd(data_NGM$y)) && sd(data_NGM$y)>0
-  map_NaCl=nrow(data_NaCl)>1 && length(unique(data_NaCl$pop_label))>1 && is.finite(sd(data_NaCl$y)) && sd(data_NaCl$y)>0
-  if(map_NGM){data_NGM$y=as.numeric(scale(data_NGM$y))}else{warning(paste(traitID,"NGM: insufficient data or no variation"))}
-  if(map_NaCl){data_NaCl$y=as.numeric(scale(data_NaCl$y))}else{warning(paste(traitID,"NaCl: insufficient data or no variation"))}
-  if(!map_NGM && !map_NaCl) next
-
-  for(chrID in c("I","II","III","IV","V","X")){
-    
-    genotype_matrix_CHR = genotype_matrix[,CHR_genotype_matrix==chrID]
-    CHR_genotype_matrix_pruned_CHR=genotype_pruned_matrix[,!CHR_genotype_matrix_pruned==chrID]
-    GRM_CHR <- Gmatrix(CHR_genotype_matrix_pruned_CHR, method="VanRaden")/2
-
-    is.NA=colSums(is.na(genotype_matrix_CHR))
-    
-    if(map_NGM){
-      gwas.NGM.CHR = GridLMM_GWAS(formula = y ~ 1 + logD + rel_humidity + temperature  + session_id + (1|date_str) + (1|phenotyped_line_ID) + (1|pop_label),
-                            test_formula = ~1, reduced_formula = ~0,
-                            data = data_NGM, X = genotype_matrix_CHR[,is.NA==0,drop=FALSE],
-                            X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 1 ,method = 'REML')
-      NGM_results <- (gwas.NGM.CHR$results)
-      write.table(NGM_results,file.path(outdir,paste0("gwas_results_",traitID,"_CHR_",chrID,"_NGM.txt")),quote=FALSE,row.names=FALSE)
-    }
-
-    if(map_NaCl){
-      gwas.NaCl.CHR = GridLMM_GWAS(formula = y ~ 1 +logD + rel_humidity + temperature + session_id + (1|date_str) + (1|phenotyped_line_ID) + (1|pop_label),
-                             test_formula = ~1, reduced_formula = ~0,
-                             data = data_NaCl, X = genotype_matrix_CHR[,is.NA==0,drop=FALSE],
-                             X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 1 ,method = 'REML')
-      NaCl_results <- (gwas.NaCl.CHR$results)
-      write.table(NaCl_results,file.path(outdir,paste0("gwas_results_",traitID,"_CHR_",chrID,"_NaCl.txt")),quote=FALSE,row.names=FALSE)
+  for(envID in c("NGM","NaCl")){
+    d=if(envID=="NGM") all_data_genotyped_NGM else all_data_genotyped_NaCl
+    d=droplevels(d[is.finite(d[,traitID]),,drop=FALSE])
+    d$y=d[,traitID]
+    map=nrow(d)>1 && length(unique(d$pop_label))>1 && is.finite(sd(d$y)) && sd(d$y)>0
+    if(map){
+      d$y=as.numeric(scale(d$y))
+      list_data[[paste(traitID,envID,sep="_")]]=d
+    }else{
+      warning(paste(traitID,envID,": insufficient data or no variation"))
     }
   }
 }
+
+## One job = one trait, one chromosome and one environment
+jobs=expand.grid(envID=c("NGM","NaCl"),chrID=vect_CHR,traitID=vect_P_traits,stringsAsFactors=FALSE)
+logdir=file.path(outdir,"logs")
+dir.create(logdir,showWarnings=FALSE,recursive=TRUE)
+
+run_GWAS <- function(i){
+  traitID=jobs$traitID[i];chrID=jobs$chrID[i];envID=jobs$envID[i]
+  key=paste(traitID,chrID,envID,sep="_")
+  start=Sys.time()
+  status <- function(state,info=""){
+    data.frame(traitID=traitID,chrID=chrID,envID=envID,status=state,
+               elapsed_min=as.numeric(difftime(Sys.time(),start,units="mins")),message=info,
+               stringsAsFactors=FALSE)
+  }
+  data=list_data[[paste(traitID,envID,sep="_")]]
+  if(is.null(data)) return(status("skipped","Insufficient data or no variation"))
+
+  message("Starting ",key)
+  log_file=file.path(logdir,paste0(key,".log"))
+  log_con=file(log_file,open="wt")
+  sink(log_con)
+  sink(log_con,type="message")
+  old_warn=options(warn=1)
+  result_file=file.path(outdir,paste0("gwas_results_",traitID,"_CHR_",chrID,"_",envID,".txt"))
+  temp_file=paste0(result_file,".tmp.",Sys.getpid())
+  on.exit({
+    options(old_warn)
+    sink(type="message")
+    sink()
+    close(log_con)
+    if(file.exists(temp_file)) unlink(temp_file)
+  },add=TRUE)
+
+  tryCatch({
+    cat("Starting",key,as.character(start),"\n")
+    genotype_matrix_CHR=list_genotype_CHR[[chrID]]
+    GRM_CHR=list_GRM_CHR[[chrID]]
+    if(ncol(genotype_matrix_CHR)==0) stop("No SNPs without NA")
+
+    if(envID=="NGM"){
+      gwas.CHR = GridLMM_GWAS(formula = y ~ 1 + logD + rel_humidity + temperature  + session_id + (1|date_str) + (1|phenotyped_line_ID) + (1|pop_label),
+                             test_formula = ~1, reduced_formula = ~0,
+                             data = data, X = genotype_matrix_CHR,
+                             X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 1 ,method = 'REML')
+    }else{
+      gwas.CHR = GridLMM_GWAS(formula = y ~ 1 +logD + rel_humidity + temperature + session_id + (1|date_str) + (1|phenotyped_line_ID) + (1|pop_label),
+                             test_formula = ~1, reduced_formula = ~0,
+                             data = data, X = genotype_matrix_CHR,
+                             X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 1 ,method = 'REML')
+    }
+    results <- (gwas.CHR$results)
+    if(is.null(results) || NROW(results)==0) stop("GridLMM returned no results")
+    write.table(results,temp_file,quote=FALSE,row.names=FALSE)
+    ## Publish the result only once the full file has been written.
+    if(!file.rename(temp_file,result_file)) stop("Could not rename the result file")
+    cat("Finished",key,as.character(Sys.time()),"\n")
+    status("ok")
+  },error=function(e){
+    message(conditionMessage(e))
+    status("failed",conditionMessage(e))
+  })
+}
+
+## Run the independent scans in parallel (Linux/macOS).
+## Dynamic scheduling: a new scan starts as soon as a core becomes available.
+## Keep mc.cores=1 inside GridLMM_GWAS to avoid nested parallelism.
+n.cores=min(n.cores,nrow(jobs))
+cat(nrow(jobs),"GWAS jobs with",n.cores,"parallel workers\n")
+results_parallel=mclapply(seq_len(nrow(jobs)),run_GWAS,
+                          mc.cores=n.cores,mc.preschedule=FALSE)
+
+## Detect workers that failed or were killed (e.g. because of insufficient RAM).
+for(i in seq_len(nrow(jobs))){
+  if(!is.data.frame(results_parallel[[i]]) || nrow(results_parallel[[i]])!=1){
+    results_parallel[[i]]=data.frame(traitID=jobs$traitID[i],chrID=jobs$chrID[i],envID=jobs$envID[i],
+                                     status="failed",elapsed_min=NA_real_,
+                                     message="Worker returned no valid status; check the log and RAM",
+                                     stringsAsFactors=FALSE)
+  }
+}
+results_parallel=do.call(rbind,results_parallel)
+write.table(results_parallel,file.path(outdir,"mapping_job_status.tsv"),sep="\t",quote=FALSE,row.names=FALSE)
+print(table(results_parallel$status))
+if(any(results_parallel$status=="failed")) stop("Some GWAS failed; see mapping_job_status.tsv and logs")
