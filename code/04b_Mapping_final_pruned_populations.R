@@ -62,13 +62,13 @@ for(traitID in vect_P_traits){
 
     is.NA=colSums(is.na(genotype_matrix_CHR))
     
-    gwas.NGM.CHR = GridLMM_GWAS(formula = y ~ 1 + logD + rel_humidity + temperature + population + (1|date_str) + (1|pop_label) + (1|session_id),
+    gwas.NGM.CHR = GridLMM_GWAS(formula = y ~ 1 + logD + rel_humidity + temperature + population + session_id + (1|date_str) + (1|phenotyped_line_ID) + (1|pop_label),
                             test_formula = ~1, reduced_formula = ~0,
                             data = all_data_genotyped_NGM, X = genotype_matrix_CHR[,is.NA==0],
                             X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 1 ,method = 'REML')
     
     
-    gwas.NaCl.CHR = GridLMM_GWAS(formula = y ~ 1 +logD + rel_humidity + temperature + population + (1|date_str) + (1|pop_label) + (1|session_id),
+    gwas.NaCl.CHR = GridLMM_GWAS(formula = y ~ 1 +logD + rel_humidity + temperature + population + session_id +(1|date_str) + (1|phenotyped_line_ID) + (1|pop_label),
                              test_formula = ~1, reduced_formula = ~0,
                              data = all_data_genotyped_NaCl, X = genotype_matrix_CHR[,is.NA==0],
                              X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 1 ,method = 'REML')

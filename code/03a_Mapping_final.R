@@ -1,17 +1,8 @@
 rm(list=ls());gc()
-#library(vcfR)
-#library(ggplot2)
-#install.packages("~/Downloads/rutilstimflutre-0.170.0.tar.gz")
-#library(rutilstimflutre)
-#library(ASRgenomics)
-#devtools::install_github('deruncie/GridLMM')
 library(GridLMM)
 library(data.table)
-#library(matrixStats)
-#library(performance)
-#library(lme4)
 library(AGHmatrix)
-#library(qqman)
+
 
 ## Repeat the old pipeline with the mean/variance but now correctly
 load('RData/Preparatory_GLMM_corrected.RData')
@@ -57,13 +48,13 @@ for(traitID in vect_P_traits){
     is.NA=colSums(is.na(genotype_matrix_CHR))
     
 
-    gwas.NGM.CHR = GridLMM_GWAS(formula = y ~ 1 + logD + rel_humidity + temperature + session_id + (1|date_str) + (1|pop_label) ,
+    gwas.NGM.CHR = GridLMM_GWAS(formula = y ~ 1 + logD + rel_humidity + temperature + session_id + (1|date_str) + (1|phenotyped_line_ID) + (1|pop_label),
                             test_formula = ~1, reduced_formula = ~0,
                             data = all_data_genotyped_NGM, X = genotype_matrix_CHR[,is.NA==0],
                             X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 1 ,method = 'REML')
     
     
-    gwas.NaCl.CHR = GridLMM_GWAS(formula = y ~ 1 +logD + rel_humidity + temperature + session_id + (1|date_str) + (1|pop_label) ,
+    gwas.NaCl.CHR = GridLMM_GWAS(formula = y ~ 1 +logD + rel_humidity + temperature + session_id + (1|date_str) + (1|phenotyped_line_ID) + (1|pop_label) ,
                              test_formula = ~1, reduced_formula = ~0,
                              data = all_data_genotyped_NaCl, X = genotype_matrix_CHR[,is.NA==0],
                              X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 1 ,method = 'REML')

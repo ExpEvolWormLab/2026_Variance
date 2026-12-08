@@ -2,9 +2,9 @@ During startup - Warning message:
 In system("uname -a", intern = TRUE) :
   running command 'uname -a' had status 1
 During startup - Warning message:
+During startup - Warning message:
 In system("uname -a", intern = TRUE) :
   running command 'uname -a' had status 1
-During startup - Warning message:
 In system("uname -a", intern = TRUE) :
   running command 'uname -a' had status 1
 During startup - Warning message:
@@ -37,7 +37,6 @@ In system("uname -a", intern = TRUE) :
      citation('vcfR') # Citation
    *****       *****      *****       *****
 
-rm: write error: Protocol not supported
 rm: write error: Protocol not supported
 rm: write error: Protocol not supported
 rm: write error: Protocol not supported

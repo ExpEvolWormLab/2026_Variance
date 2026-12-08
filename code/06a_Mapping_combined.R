@@ -32,6 +32,10 @@ vect_P_traits = c("ln_area.F","ln_var_area.F","ln_CV2_area")
 CHR_genotype_matrix = tstrsplit(colnames(genotype_matrix),"_")[[1]]
 CHR_genotype_matrix_pruned = tstrsplit(colnames(genotype_pruned_matrix),"_")[[1]]
 
+## Phenotyped line times environment as random effect
+all_data_genotyped$phenotyped_line_ID_env = paste(all_data_genotyped$phenotyped_line_ID,all_data_genotyped$env_label,sep='_')
+
+
 ## Reduced the pruned genotype matrix
 
 for(traitID in vect_P_traits){
@@ -48,7 +52,7 @@ for(traitID in vect_P_traits){
     is.NA=colSums(is.na(genotype_matrix_CHR))
     
 
-    gwas.combined.CHR = GridLMM_GWAS(formula = y ~ 1 + logD + rel_humidity + temperature + env_label + session_id + (1|date_str) + (1|pop_label),
+    gwas.combined.CHR = GridLMM_GWAS(formula = y ~ 1 + logD + rel_humidity + temperature + env_label + session_id + (1|date_str) + (1|phenotyped_line_ID_env) + (1|pop_label),
                             test_formula = ~1, reduced_formula = ~0,
                             data = all_data_genotyped, X = genotype_matrix_CHR[,is.NA==0],
                             X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 1 ,method = 'REML')
@@ -57,7 +61,7 @@ for(traitID in vect_P_traits){
     combined_results <- (gwas.combined.CHR$results)
     write.table(combined_results,paste0("GridLMM_results_mixed_perCHR_combined/gwas_results_",traitID,"_CHR_",chrID,".txt"),quote=FALSE,row.names=FALSE)
 
-    gwas.combined.CHR.with.pop = GridLMM_GWAS(formula = y ~ 1 + logD + rel_humidity + temperature + env_label + session_id + population + (1|date_str) + (1|pop_label),
+    gwas.combined.CHR.with.pop = GridLMM_GWAS(formula = y ~ 1 + logD + rel_humidity + temperature + env_label + session_id + population + (1|date_str) + (1|phenotyped_line_ID_env) + (1|pop_label),
                                      test_formula = ~1, reduced_formula = ~0,
                                      data = all_data_genotyped, X = genotype_matrix_CHR[,is.NA==0],
                                      X_ID = 'pop_label', relmat = list(pop_label = GRM_CHR), mc.cores = 1 ,method = 'REML')
