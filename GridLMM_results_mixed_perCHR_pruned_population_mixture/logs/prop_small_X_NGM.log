@@ -23,3 +23,5 @@ Starting prop_small_X_NGM 2026-12-09 00:32:12.820217
 [1,]          0.3339844  0.078125 0.01953125
 [1] "step: 1, num_h2s: 1, num active: 1663"
 [1] "step: 2, num_h2s: 26, num active: 1663"
+[1] "step: 3, num_h2s: 36, num active: 52"
+Finished prop_small_X_NGM 2026-12-09 00:42:58.4546 
