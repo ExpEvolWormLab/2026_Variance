@@ -1,0 +1,33 @@
+$fit_seed
+[1] 123
+
+$sample_seed
+[1] 321
+
+$min_tracks
+[1] 100
+
+$Gmax
+[1] 3
+
+$mode_ratio
+[1] 0.40 0.75
+
+$D
+[1] 2
+
+$min_prop
+[1] 0.05
+
+$valley_ratio
+[1] 0.9
+
+$small_density
+[1] 0.5
+
+$adult_density
+[1] 0.25
+
+$min_peak
+[1] 0.001
+
