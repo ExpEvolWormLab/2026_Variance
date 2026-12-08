@@ -1,0 +1,26 @@
+Starting ln_area.F_IV_NaCl 2026-12-08 23:16:01.965557 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 7"
+[1] "step_size: 0.25, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 17"
+[1] "step_size: 0.125, num_to_test: 12"
+[1] "step_size: 0.0625, num_to_test: 26"
+[1] "step_size: 0.0625, num_to_test: 12"
+[1] "step_size: 0.03125, num_to_test: 49"
+[1] "step_size: 0.03125, num_to_test: 4"
+[1] "step_size: 0.015625, num_to_test: 26"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 26"
+[1] "step_size: 0.0078125, num_to_test: 17"
+[1] "step_size: 0.00390625, num_to_test: 43"
+[1] "step_size: 0.001953125, num_to_test: 43"
+[1] "step_size: 0.001953125, num_to_test: 18"
+[1] "GridLMM_posterior h2s:"
+     phenotyped_line_ID  pop_label  date_str
+[1,]          0.2558594 0.09960938 0.1621094
+[1] "step: 1, num_h2s: 1, num active: 3792"
+[1] "step: 2, num_h2s: 26, num active: 3792"
+[1] "step: 3, num_h2s: 33, num active: 154"
+[1] "step: 4, num_h2s: 24, num active: 9"
+Finished ln_area.F_IV_NaCl 2026-12-08 23:23:28.517865 

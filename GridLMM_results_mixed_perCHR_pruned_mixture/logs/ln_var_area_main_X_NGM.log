@@ -1,0 +1,6 @@
+Starting ln_var_area_main_X_NGM 2026-12-08 23:37:09.428566 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 7"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 11"

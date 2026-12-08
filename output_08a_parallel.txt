@@ -1,0 +1,275 @@
+nohup: ignoring input
+         used (Mb) gc trigger (Mb) max used (Mb)
+Ncells 300467 16.1     707682 37.8   492918 26.4
+Vcells 521929  4.0    8388608 64.0  1973577 15.1
+
+   *****       ***   vcfR   ***       *****
+   This is vcfR 1.15.0 
+     browseVignettes('vcfR') # Documentation
+     citation('vcfR') # Citation
+   *****       *****      *****       *****
+
+Scanning file to determine attributes.
+File attributes:
+  meta lines: 12
+  header_line: 13
+  variant count: 22434
+  column count: 1010
+Meta line 12 read in.
+All meta lines processed.
+gt matrix initialized.
+Character matrix gt created.
+  Character matrix gt rows: 22434
+  Character matrix gt cols: 1010
+  skip: 0
+  nrows: 22434
+  row_num: 0
+Processed variant 1000Processed variant 2000Processed variant 3000Processed variant 4000Processed variant 5000Processed variant 6000Processed variant 7000Processed variant 8000Processed variant 9000Processed variant 10000Processed variant 11000Processed variant 12000Processed variant 13000Processed variant 14000Processed variant 15000Processed variant 16000Processed variant 17000Processed variant 18000Processed variant 19000Processed variant 20000Processed variant 21000Processed variant 22000Processed variant: 22434
+All variants processed
+[1] 22434
+                 trait env_label n_movies n_lines n_phenotyped_lines n_dates
+1            ln_area.F       NGM     2374     963               1039     303
+2            ln_area.F      NaCl     1770     902                974     266
+3        ln_var_area.F       NGM     2374     963               1039     303
+4        ln_var_area.F      NaCl     1770     902                974     266
+5          ln_CV2_area       NGM     2374     963               1039     303
+6          ln_CV2_area      NaCl     1770     902                974     266
+7        ln_area_adult       NGM     2364     962               1038     303
+8        ln_area_adult      NaCl     1728     896                966     266
+9    ln_var_area_adult       NGM     2364     962               1038     303
+10   ln_var_area_adult      NaCl     1728     896                966     266
+11   ln_CV2_area_adult       NGM     2364     962               1038     303
+12   ln_CV2_area_adult      NaCl     1728     896                966     266
+13    ln_var_area_main       NGM     2364     962               1038     303
+14    ln_var_area_main      NaCl     1728     896                966     266
+15          prop_small       NGM     2364     962               1038     303
+16          prop_small      NaCl     1728     896                966     266
+17 relative_size_small       NGM      804     497                516     257
+18 relative_size_small      NaCl      414     330                334     174
+   n_excluded        mean         sd n_zero
+1           0 -2.56020676 0.21472522      0
+2           0 -2.88041212 0.22049734      0
+3           0 -8.18287826 0.60767448      0
+4           0 -8.68661010 0.61905376      0
+5           0 -3.06246473 0.54489095      0
+6           0 -2.92578586 0.35399846      0
+7          10 -2.51643775 0.21463284      0
+8          42 -2.85418416 0.22567397      0
+9          10 -8.36672452 0.53206393      0
+10         42 -8.73778968 0.59634862      0
+11         10 -3.33384902 0.41124194      0
+12         42 -3.02942136 0.33350707      0
+13         10 -9.34601430 0.72853580      0
+14         42 -9.43445994 0.79711433      0
+15         10  0.08980248 0.15097845   1560
+16         42  0.06299245 0.12742182   1314
+17       1570  0.56269843 0.05187891      0
+18       1356  0.66204270 0.04881890      0
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1881 
+
+Missing data check: 
+	Total SNPs: 1881 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1881  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1881 SNPs 
+	Final:  1881  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 1.595  seconds 
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1638 
+
+Missing data check: 
+	Total SNPs: 1638 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1638  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1638 SNPs 
+	Final:  1638  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.675  seconds 
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1758 
+
+Missing data check: 
+	Total SNPs: 1758 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1758  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1758 SNPs 
+	Final:  1758  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.747  seconds 
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1808 
+
+Missing data check: 
+	Total SNPs: 1808 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1808  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1808 SNPs 
+	Final:  1808  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.728  seconds 
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1532 
+
+Missing data check: 
+	Total SNPs: 1532 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1532  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1532 SNPs 
+	Final:  1532  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.583  seconds 
+Initial data: 
+	Number of Individuals: 966 
+	Number of Markers: 1945 
+
+Missing data check: 
+	Total SNPs: 1945 
+	 0 SNPs dropped due to missing data threshold of 0.5 
+	Total of: 1945  SNPs 
+
+MAF check: 
+	No SNPs with MAF below 0 
+
+Heterozigosity data check: 
+	No SNPs with heterozygosity, missing threshold of =  0 
+
+Summary check: 
+	Initial:  1945 SNPs 
+	Final:  1945  SNPs ( 0  SNPs removed) 
+ 
+Completed! Time = 0.757  seconds 
+           used  (Mb) gc trigger   (Mb)  max used   (Mb)
+Ncells  1999090 106.8    4758751  254.2   3603024  192.5
+Vcells 55115425 420.5  153319148 1169.8 374155100 2854.6
+108 GWAS jobs with 32 parallel workers
+Starting ln_area.F_I_NGM
+Starting ln_area.F_I_NaCl
+Starting ln_area.F_II_NGM
+Starting ln_area.F_II_NaCl
+Starting ln_area.F_III_NGM
+Starting ln_area.F_III_NaCl
+Starting ln_area.F_IV_NGM
+Starting ln_area.F_IV_NaCl
+Starting ln_area.F_V_NGM
+Starting ln_area.F_V_NaCl
+Starting ln_area.F_X_NGM
+Starting ln_area.F_X_NaCl
+Starting ln_var_area.F_I_NGM
+Starting ln_var_area.F_I_NaCl
+Starting ln_var_area.F_II_NGM
+Starting ln_var_area.F_II_NaCl
+Starting ln_var_area.F_III_NGM
+Starting ln_var_area.F_III_NaCl
+Starting ln_var_area.F_IV_NGM
+Starting ln_var_area.F_IV_NaCl
+Starting ln_var_area.F_V_NGM
+Starting ln_var_area.F_V_NaCl
+Starting ln_var_area.F_X_NGM
+Starting ln_var_area.F_X_NaCl
+Starting ln_CV2_area_I_NGM
+Starting ln_CV2_area_I_NaCl
+Starting ln_CV2_area_II_NGM
+Starting ln_CV2_area_II_NaCl
+Starting ln_CV2_area_III_NGM
+Starting ln_CV2_area_III_NaCl
+Starting ln_CV2_area_IV_NGM
+Starting ln_CV2_area_IV_NaCl
+Starting ln_CV2_area_V_NGM
+Starting ln_CV2_area_V_NaCl
+Starting ln_CV2_area_X_NGM
+Starting ln_CV2_area_X_NaCl
+Starting ln_area_adult_I_NGM
+Starting ln_area_adult_I_NaCl
+Starting ln_area_adult_II_NGM
+Starting ln_area_adult_II_NaCl
+Starting ln_area_adult_III_NGM
+Starting ln_area_adult_III_NaCl
+Starting ln_area_adult_IV_NGM
+Starting ln_area_adult_IV_NaCl
+Starting ln_area_adult_V_NGM
+Starting ln_area_adult_V_NaCl
+Starting ln_area_adult_X_NGM
+Starting ln_area_adult_X_NaCl
+Starting ln_var_area_adult_I_NGM
+Starting ln_var_area_adult_I_NaCl
+Starting ln_var_area_adult_II_NGM
+Starting ln_var_area_adult_II_NaCl
+Starting ln_var_area_adult_III_NGM
+Starting ln_var_area_adult_III_NaCl
+Starting ln_var_area_adult_IV_NGM
+Starting ln_var_area_adult_IV_NaCl
+Starting ln_var_area_adult_V_NGM
+Starting ln_var_area_adult_V_NaCl
+Starting ln_var_area_adult_X_NGM
+Starting ln_var_area_adult_X_NaCl
+Starting ln_CV2_area_adult_I_NGM
+Starting ln_CV2_area_adult_I_NaCl
+Starting ln_CV2_area_adult_II_NGM
+Starting ln_CV2_area_adult_II_NaCl
+Starting ln_CV2_area_adult_III_NGM
+Starting ln_CV2_area_adult_III_NaCl
+Starting ln_CV2_area_adult_IV_NGM
+Starting ln_CV2_area_adult_IV_NaCl
+Starting ln_CV2_area_adult_V_NGM
+Starting ln_CV2_area_adult_V_NaCl
+Starting ln_CV2_area_adult_X_NGM
+Starting ln_CV2_area_adult_X_NaCl
+Starting ln_var_area_main_I_NGM
+Starting ln_var_area_main_I_NaCl
+Starting ln_var_area_main_II_NGM
+Starting ln_var_area_main_II_NaCl
+Starting ln_var_area_main_III_NGM
+Starting ln_var_area_main_III_NaCl
+Starting ln_var_area_main_IV_NGM
+Starting ln_var_area_main_IV_NaCl
+Starting ln_var_area_main_V_NGM
+Starting ln_var_area_main_V_NaCl
+Starting ln_var_area_main_X_NGM
+Starting ln_var_area_main_X_NaCl

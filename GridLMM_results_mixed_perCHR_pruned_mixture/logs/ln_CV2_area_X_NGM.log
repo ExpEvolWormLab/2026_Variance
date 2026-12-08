@@ -1,0 +1,25 @@
+Starting ln_CV2_area_X_NGM 2026-12-08 23:22:14.948206 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 7"
+[1] "step_size: 0.25, num_to_test: 7"
+[1] "step_size: 0.125, num_to_test: 22"
+[1] "step_size: 0.125, num_to_test: 8"
+[1] "step_size: 0.0625, num_to_test: 26"
+[1] "step_size: 0.0625, num_to_test: 20"
+[1] "step_size: 0.03125, num_to_test: 51"
+[1] "step_size: 0.03125, num_to_test: 6"
+[1] "step_size: 0.015625, num_to_test: 26"
+[1] "step_size: 0.0078125, num_to_test: 26"
+[1] "step_size: 0.0078125, num_to_test: 12"
+[1] "step_size: 0.00390625, num_to_test: 49"
+[1] "step_size: 0.00390625, num_to_test: 4"
+[1] "step_size: 0.001953125, num_to_test: 49"
+[1] "step_size: 0.001953125, num_to_test: 12"
+[1] "GridLMM_posterior h2s:"
+     phenotyped_line_ID pop_label   date_str
+[1,]          0.2832031 0.2207031 0.09179688
+[1] "step: 1, num_h2s: 1, num active: 1663"
+[1] "step: 2, num_h2s: 26, num active: 1663"
+[1] "step: 3, num_h2s: 33, num active: 38"
+Finished ln_CV2_area_X_NGM 2026-12-08 23:36:43.08384 
