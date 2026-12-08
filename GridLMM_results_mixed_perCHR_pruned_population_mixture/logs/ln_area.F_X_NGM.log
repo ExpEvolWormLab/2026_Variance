@@ -4,3 +4,6 @@ Starting ln_area.F_X_NGM 2026-12-08 23:49:37.763946
 [1] "step_size: 0.25, num_to_test: 7"
 [1] "step_size: 0.25, num_to_test: 5"
 [1] "step_size: 0.125, num_to_test: 17"
+[1] "step_size: 0.125, num_to_test: 7"
+[1] "step_size: 0.0625, num_to_test: 26"
+[1] "step_size: 0.0625, num_to_test: 8"

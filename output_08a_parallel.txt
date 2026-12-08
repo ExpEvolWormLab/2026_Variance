@@ -297,3 +297,6 @@ Starting relative_size_small_V_NGM
 Starting relative_size_small_V_NaCl
 Starting relative_size_small_X_NGM
 Starting relative_size_small_X_NaCl
+
+ ok 
+108 

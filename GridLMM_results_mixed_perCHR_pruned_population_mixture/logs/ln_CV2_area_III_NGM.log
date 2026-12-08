@@ -3,3 +3,7 @@ Starting ln_CV2_area_III_NGM 2026-12-08 23:49:38.704078
 [1] "step_size: 0.5, num_to_test: 4"
 [1] "step_size: 0.25, num_to_test: 7"
 [1] "step_size: 0.25, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 17"
+[1] "step_size: 0.125, num_to_test: 12"
+[1] "step_size: 0.0625, num_to_test: 26"
+[1] "step_size: 0.0625, num_to_test: 8"

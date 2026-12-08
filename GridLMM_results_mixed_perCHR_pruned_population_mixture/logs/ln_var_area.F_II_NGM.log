@@ -4,3 +4,8 @@ Starting ln_var_area.F_II_NGM 2026-12-08 23:49:37.922835
 [1] "step_size: 0.25, num_to_test: 7"
 [1] "step_size: 0.25, num_to_test: 5"
 [1] "step_size: 0.125, num_to_test: 17"
+[1] "step_size: 0.125, num_to_test: 12"
+[1] "step_size: 0.125, num_to_test: 5"
+[1] "step_size: 0.0625, num_to_test: 17"
+[1] "step_size: 0.0625, num_to_test: 5"
+[1] "step_size: 0.0625, num_to_test: 14"

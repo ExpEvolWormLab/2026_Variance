@@ -23,3 +23,6 @@ Starting prop_small_X_NGM 2026-12-08 23:42:56.344915
 [1] "step: 1, num_h2s: 1, num active: 1663"
 [1] "step: 2, num_h2s: 26, num active: 1663"
 [1] "step: 3, num_h2s: 36, num active: 71"
+[1] "step: 4, num_h2s: 9, num active: 1"
+[1] "step: 5, num_h2s: 15, num active: 1"
+Finished prop_small_X_NGM 2026-12-08 23:52:23.099712 
