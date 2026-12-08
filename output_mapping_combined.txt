@@ -1019,3 +1019,9 @@ Completed! Time = 0.812  seconds
 [1,]               0.234375 0.3066406   0.0625
 [1] "step: 1, num_h2s: 1, num active: 56179"
 [1] "step: 2, num_h2s: 26, num active: 56179"
+[1] "step: 3, num_h2s: 24, num active: 32"
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 7"
+[1] "step_size: 0.25, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 17"

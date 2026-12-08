@@ -10,3 +10,16 @@ Starting ln_CV2_area_III_NaCl 2026-12-08 23:49:38.808089
 [1] "step_size: 0.03125, num_to_test: 8"
 [1] "step_size: 0.015625, num_to_test: 26"
 [1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 26"
+[1] "step_size: 0.0078125, num_to_test: 20"
+[1] "step_size: 0.00390625, num_to_test: 52"
+[1] "step_size: 0.00390625, num_to_test: 20"
+[1] "step_size: 0.001953125, num_to_test: 52"
+[1] "step_size: 0.001953125, num_to_test: 24"
+[1] "GridLMM_posterior h2s:"
+     phenotyped_line_ID  pop_label   date_str
+[1,]          0.4082031 0.06640625 0.07617188
+[1] "step: 1, num_h2s: 1, num active: 5580"
+[1] "step: 2, num_h2s: 26, num active: 5580"
+[1] "step: 3, num_h2s: 33, num active: 50"
+Finished ln_CV2_area_III_NaCl 2026-12-09 00:03:07.779459 

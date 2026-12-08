@@ -1,0 +1,28 @@
+Starting relative_size_small_IV_NGM 2026-12-09 00:35:14.751987 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 7"
+[1] "step_size: 0.25, num_to_test: 5"
+[1] "step_size: 0.125, num_to_test: 22"
+[1] "step_size: 0.125, num_to_test: 11"
+[1] "step_size: 0.0625, num_to_test: 40"
+[1] "step_size: 0.0625, num_to_test: 7"
+[1] "step_size: 0.03125, num_to_test: 26"
+[1] "step_size: 0.03125, num_to_test: 20"
+[1] "step_size: 0.015625, num_to_test: 52"
+[1] "step_size: 0.015625, num_to_test: 15"
+[1] "step_size: 0.0078125, num_to_test: 52"
+[1] "step_size: 0.0078125, num_to_test: 8"
+[1] "step_size: 0.00390625, num_to_test: 52"
+[1] "step_size: 0.00390625, num_to_test: 20"
+[1] "step_size: 0.001953125, num_to_test: 52"
+[1] "step_size: 0.001953125, num_to_test: 24"
+[1] "GridLMM_posterior h2s:"
+     phenotyped_line_ID  pop_label   date_str
+[1,]          0.2949219 0.08203125 0.06835938
+[1] "step: 1, num_h2s: 1, num active: 3792"
+[1] "step: 2, num_h2s: 26, num active: 3792"
+[1] "step: 3, num_h2s: 77, num active: 799"
+[1] "step: 4, num_h2s: 52, num active: 87"
+[1] "step: 5, num_h2s: 27, num active: 10"
+Finished relative_size_small_IV_NGM 2026-12-09 00:38:22.65749 

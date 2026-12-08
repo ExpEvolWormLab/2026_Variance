@@ -1,0 +1,26 @@
+Starting ln_CV2_area_adult_IV_NaCl 2026-12-09 00:15:22.928591 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 7"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 11"
+[1] "step_size: 0.125, num_to_test: 7"
+[1] "step_size: 0.0625, num_to_test: 26"
+[1] "step_size: 0.0625, num_to_test: 7"
+[1] "step_size: 0.03125, num_to_test: 26"
+[1] "step_size: 0.03125, num_to_test: 15"
+[1] "step_size: 0.015625, num_to_test: 43"
+[1] "step_size: 0.015625, num_to_test: 8"
+[1] "step_size: 0.0078125, num_to_test: 49"
+[1] "step_size: 0.0078125, num_to_test: 15"
+[1] "step_size: 0.00390625, num_to_test: 51"
+[1] "step_size: 0.00390625, num_to_test: 17"
+[1] "step_size: 0.001953125, num_to_test: 52"
+[1] "step_size: 0.001953125, num_to_test: 24"
+[1] "GridLMM_posterior h2s:"
+     phenotyped_line_ID  pop_label  date_str
+[1,]          0.1777344 0.06054688 0.0390625
+[1] "step: 1, num_h2s: 1, num active: 3792"
+[1] "step: 2, num_h2s: 26, num active: 3792"
+[1] "step: 3, num_h2s: 30, num active: 20"
+Finished ln_CV2_area_adult_IV_NaCl 2026-12-09 00:26:31.099421 

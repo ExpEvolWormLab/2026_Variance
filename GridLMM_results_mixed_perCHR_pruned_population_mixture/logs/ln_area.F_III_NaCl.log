@@ -9,3 +9,19 @@ Starting ln_area.F_III_NaCl 2026-12-08 23:49:37.62153
 [1] "step_size: 0.0625, num_to_test: 7"
 [1] "step_size: 0.03125, num_to_test: 43"
 [1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 49"
+[1] "step_size: 0.015625, num_to_test: 13"
+[1] "step_size: 0.0078125, num_to_test: 43"
+[1] "step_size: 0.0078125, num_to_test: 16"
+[1] "step_size: 0.00390625, num_to_test: 49"
+[1] "step_size: 0.00390625, num_to_test: 24"
+[1] "step_size: 0.001953125, num_to_test: 52"
+[1] "step_size: 0.001953125, num_to_test: 20"
+[1] "GridLMM_posterior h2s:"
+     phenotyped_line_ID  pop_label  date_str
+[1,]          0.2871094 0.05664062 0.1386719
+[1] "step: 1, num_h2s: 1, num active: 5580"
+[1] "step: 2, num_h2s: 26, num active: 5580"
+[1] "step: 3, num_h2s: 44, num active: 176"
+[1] "step: 4, num_h2s: 15, num active: 1"
+Finished ln_area.F_III_NaCl 2026-12-09 00:05:20.069177 

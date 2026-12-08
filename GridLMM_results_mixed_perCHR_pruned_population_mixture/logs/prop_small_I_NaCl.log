@@ -1,0 +1,26 @@
+Starting prop_small_I_NaCl 2026-12-09 00:25:42.16397 
+[1] "Estimating h2_start via null model"
+[1] "step_size: 0.5, num_to_test: 4"
+[1] "step_size: 0.25, num_to_test: 7"
+[1] "step_size: 0.25, num_to_test: 2"
+[1] "step_size: 0.125, num_to_test: 11"
+[1] "step_size: 0.125, num_to_test: 3"
+[1] "step_size: 0.0625, num_to_test: 11"
+[1] "step_size: 0.0625, num_to_test: 3"
+[1] "step_size: 0.03125, num_to_test: 11"
+[1] "step_size: 0.03125, num_to_test: 7"
+[1] "step_size: 0.015625, num_to_test: 17"
+[1] "step_size: 0.015625, num_to_test: 9"
+[1] "step_size: 0.0078125, num_to_test: 28"
+[1] "step_size: 0.0078125, num_to_test: 5"
+[1] "step_size: 0.00390625, num_to_test: 32"
+[1] "step_size: 0.00390625, num_to_test: 8"
+[1] "step_size: 0.001953125, num_to_test: 34"
+[1] "step_size: 0.001953125, num_to_test: 5"
+[1] "GridLMM_posterior h2s:"
+     phenotyped_line_ID pop_label   date_str
+[1,]           0.171875         0 0.01953125
+[1] "step: 1, num_h2s: 1, num active: 2033"
+[1] "step: 2, num_h2s: 17, num active: 2033"
+[1] "step: 3, num_h2s: 6, num active: 1"
+Finished prop_small_I_NaCl 2026-12-09 00:30:26.277618 

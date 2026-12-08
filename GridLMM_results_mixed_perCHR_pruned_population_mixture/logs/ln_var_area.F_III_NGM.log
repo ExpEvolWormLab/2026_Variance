@@ -6,3 +6,20 @@ Starting ln_var_area.F_III_NGM 2026-12-08 23:49:38.025486
 [1] "step_size: 0.125, num_to_test: 17"
 [1] "step_size: 0.125, num_to_test: 12"
 [1] "step_size: 0.0625, num_to_test: 26"
+[1] "step_size: 0.0625, num_to_test: 8"
+[1] "step_size: 0.03125, num_to_test: 26"
+[1] "step_size: 0.03125, num_to_test: 8"
+[1] "step_size: 0.015625, num_to_test: 43"
+[1] "step_size: 0.0078125, num_to_test: 26"
+[1] "step_size: 0.0078125, num_to_test: 17"
+[1] "step_size: 0.00390625, num_to_test: 43"
+[1] "step_size: 0.00390625, num_to_test: 18"
+[1] "step_size: 0.001953125, num_to_test: 52"
+[1] "step_size: 0.001953125, num_to_test: 16"
+[1] "GridLMM_posterior h2s:"
+     phenotyped_line_ID pop_label  date_str
+[1,]          0.3691406  0.078125 0.1328125
+[1] "step: 1, num_h2s: 1, num active: 5580"
+[1] "step: 2, num_h2s: 26, num active: 5580"
+[1] "step: 3, num_h2s: 30, num active: 30"
+Finished ln_var_area.F_III_NGM 2026-12-09 00:14:42.380614 
