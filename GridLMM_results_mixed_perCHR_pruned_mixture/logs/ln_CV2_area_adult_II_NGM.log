@@ -14,3 +14,13 @@ Starting ln_CV2_area_adult_II_NGM 2026-12-08 23:30:46.824215
 [1] "step_size: 0.0078125, num_to_test: 26"
 [1] "step_size: 0.0078125, num_to_test: 8"
 [1] "step_size: 0.00390625, num_to_test: 43"
+[1] "step_size: 0.00390625, num_to_test: 10"
+[1] "step_size: 0.001953125, num_to_test: 43"
+[1] "step_size: 0.001953125, num_to_test: 19"
+[1] "GridLMM_posterior h2s:"
+     phenotyped_line_ID  pop_label  date_str
+[1,]          0.1113281 0.09570312 0.1230469
+[1] "step: 1, num_h2s: 1, num active: 5147"
+[1] "step: 2, num_h2s: 26, num active: 5147"
+[1] "step: 3, num_h2s: 36, num active: 126"
+Finished ln_CV2_area_adult_II_NGM 2026-12-08 23:46:07.064926 

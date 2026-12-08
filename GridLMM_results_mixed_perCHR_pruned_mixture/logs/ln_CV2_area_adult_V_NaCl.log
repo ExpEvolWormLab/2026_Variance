@@ -21,3 +21,5 @@ Starting ln_CV2_area_adult_V_NaCl 2026-12-08 23:32:29.297212
 [1,]          0.1933594 0.06445312 0.03710938
 [1] "step: 1, num_h2s: 1, num active: 3341"
 [1] "step: 2, num_h2s: 26, num active: 3341"
+[1] "step: 3, num_h2s: 36, num active: 52"
+Finished ln_CV2_area_adult_V_NaCl 2026-12-08 23:38:31.492088 

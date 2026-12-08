@@ -8,3 +8,18 @@ Starting ln_var_area_main_V_NaCl 2026-12-08 23:36:43.192514
 [1] "step_size: 0.0625, num_to_test: 34"
 [1] "step_size: 0.0625, num_to_test: 7"
 [1] "step_size: 0.03125, num_to_test: 43"
+[1] "step_size: 0.03125, num_to_test: 7"
+[1] "step_size: 0.015625, num_to_test: 26"
+[1] "step_size: 0.015625, num_to_test: 17"
+[1] "step_size: 0.0078125, num_to_test: 49"
+[1] "step_size: 0.0078125, num_to_test: 7"
+[1] "step_size: 0.00390625, num_to_test: 43"
+[1] "step_size: 0.001953125, num_to_test: 43"
+[1] "step_size: 0.001953125, num_to_test: 24"
+[1] "GridLMM_posterior h2s:"
+     phenotyped_line_ID  pop_label  date_str
+[1,]          0.1191406 0.04492188 0.1660156
+[1] "step: 1, num_h2s: 1, num active: 3341"
+[1] "step: 2, num_h2s: 26, num active: 3341"
+[1] "step: 3, num_h2s: 45, num active: 62"
+Finished ln_var_area_main_V_NaCl 2026-12-08 23:43:18.928026 
