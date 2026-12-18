@@ -4,7 +4,10 @@ gc()
 library(lme4)
 library(ggplot2)
 
-load("RData/Preparatory_GLMM_corrected.RData")
+load("RData/Preparatory_GLMM_noLarge.RData")
+all_data_genotyped_NGM=subset(all_data_genotyped_NGM,pop_label!="N2" & n_alive>=20)
+all_data_genotyped_NaCl=subset(all_data_genotyped_NaCl,pop_label!="N2" & n_alive>=20)
+
 
 dir.create("output", showWarnings = FALSE)
 dir.create("plots", showWarnings = FALSE)
@@ -42,7 +45,7 @@ get_repeatability <- function(fit) {
   
   vc <- as.data.frame(VarCorr(fit))
   
-  V_line <- vc$vcov[vc$grp == "pop_label"]
+  V_line <- vc$vcov[vc$grp == "phenotyped_line_ID"]
   V_date <- vc$vcov[vc$grp == "date_str"]
   V_res  <- sigma(fit)^2
   
@@ -79,7 +82,7 @@ for (env in names(datasets)) {
     vars <- c(
       trait, "session_id", "population",
       "logD", "temperature", "rel_humidity",
-      "pop_label", "date_str"
+      "phenotyped_line_ID", "date_str"
     )
     
     # Trait-specific complete cases
@@ -90,14 +93,14 @@ for (env in names(datasets)) {
     
     d$session_id <- factor(d$session_id)
     d$population <- factor(d$population)
-    d$pop_label  <- factor(d$pop_label)
+    d$phenotyped_line_ID  <- factor(d$phenotyped_line_ID)
     d$date_str   <- factor(d$date_str)
     
     # Same fixed and random effects as variance analysis
     fit <- lmer(
       y ~ session_id + population +
         logD + temperature + rel_humidity +
-        (1 | pop_label) + (1 | date_str),
+        (1 | phenotyped_line_ID) + (1 | date_str),
       data = d,
       REML = TRUE
     )
@@ -132,8 +135,8 @@ for (env in names(datasets)) {
       environment = env,
       trait = trait,
       n_movies = nrow(d),
-      n_lines = nlevels(d$pop_label),
-      n_repeated_lines = sum(table(d$pop_label) >= 2),
+      n_lines = nlevels(d$phenotyped_line_ID),
+      n_repeated_lines = sum(table(d$phenotyped_line_ID) >= 2),
       n_dates = nlevels(d$date_str),
       
       V_line = unname(estimates["V_line"]),
@@ -164,7 +167,7 @@ print(repeatability_mean)
 
 write.table(
   repeatability_mean,
-  "output/repeatability_mean_bootstrap.tsv",
+  "output/noLarge_repeatability_mean_bootstrap.tsv",
   sep = "\t",
   quote = FALSE,
   row.names = FALSE
@@ -172,7 +175,7 @@ write.table(
 
 saveRDS(
   boot_results,
-  "output/repeatability_mean_bootstrap.rds"
+  "output/noLarge_repeatability_mean_bootstrap.rds"
 )
 
 # ============================================================
@@ -206,10 +209,10 @@ p <- ggplot(
   ) +
   theme_classic(base_size = 12)
 
-print(p)
+# Plot saved below
 
 ggsave(
-  "plots/Repeatability_mean_bootstrap.pdf",
+  "plots/noLarge_Repeatability_mean_bootstrap.pdf",
   plot = p,
   width = 8,
   height = 5

@@ -13,8 +13,9 @@ library(data.table)
 #library(AGHmatrix)
 #library(qqman)
 
-load('RData/Preparatory_GLMM_corrected.RData')
+load('RData/Preparatory_GLMM_noLarge.RData')
 
+pdf("plots/noLarge_panel_diagnostics.pdf")
 ## Create the population ID
 population = tstrsplit(row.names(GRM_sub),"L")[[1]]
 population[population==""]=paste0("L",tstrsplit(row.names(GRM_sub),"L")[[2]])[population==""]
@@ -28,7 +29,7 @@ pca.Matrix <- prcomp(GRM_sub)
 
 barplot(pca.Matrix$sdev)
 vect_color=c("black",rep("cornflowerblue",6),rep("darkgreen",3),rep("firebrick3",4),"yellow","magenta",rep("orange",3))
-pdf("plots/PCA_relationship_matrix.pdf")
+pdf("plots/noLarge_PCA_relationship_matrix.pdf")
 plot(pca.Matrix$rotation[,1],pca.Matrix$rotation[,2],pch=16,col=vect_color[as.numeric(as.factor(population))],xlab="PCA axis 1 - GRM matrix",ylab="PCA axis 2 - GRM matrix",
      las=1,bty="n",ylim=c(-.1,0.08))
 legend(.02,-0.07,col=c('black',"cornflowerblue","darkgreen","firebrick3","yellow","orange"),c("A6140","CA","GA","GT/GM","LR3","SMR"),pch=16,
@@ -43,7 +44,7 @@ population2=population[!population%in%c("SMR24","SMR25","SMR40","LR3")]
 pca.Matrix2 <- prcomp(GRM_sub2)
 barplot(pca.Matrix2$sdev)
 vect_color=c("black",rep("cornflowerblue",6),rep("darkgreen",3),rep("firebrick3",4),"yellow","magenta",rep("orange",3))
-pdf("plots/PCA_relationship_matrix_noLR_SMR.pdf")
+pdf("plots/noLarge_PCA_relationship_matrix_noLR_SMR.pdf")
 plot(pca.Matrix2$rotation[,1],pca.Matrix2$rotation[,2],pch=16,col=vect_color[as.numeric(as.factor(population2))],xlab="PCA axis 1 - GRM matrix",ylab="PCA axis 2 - GRM matrix",
      las=1,bty="n")
 abline(a=0.014,b=-.7)
@@ -207,7 +208,7 @@ head(top, 20)
 # Export
 write.table(
   scan,
-  "output/PCA_groups_genome_scan.tsv",
+  "output/noLarge_PCA_groups_genome_scan.tsv",
   sep = "\t",
   quote = FALSE,
   row.names = FALSE
@@ -283,7 +284,7 @@ p1 <- ggplot(
 print(p1)
 
 ggsave(
-  "plots/PCA_groups_Manhattan.pdf",
+  "plots/noLarge_PCA_groups_Manhattan.pdf",
   p1, width = 12, height = 5
 )
 
@@ -318,9 +319,11 @@ p2 <- ggplot(
 print(p2)
 
 ggsave(
-  "plots/PCA_groups_frequency_difference.pdf",
+  "plots/noLarge_PCA_groups_frequency_difference.pdf",
   p2, width = 12, height = 5
 )
 
 
 
+
+dev.off()

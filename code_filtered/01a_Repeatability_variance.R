@@ -1,8 +1,11 @@
 rm(list=ls())
 gc()
-load('RData/Preparatory_GLMM_corrected.RData')
+load('RData/Preparatory_GLMM_noLarge.RData')
+all_data_genotyped_NGM=subset(all_data_genotyped_NGM,pop_label!="N2" & n_alive>=20)
+all_data_genotyped_NaCl=subset(all_data_genotyped_NaCl,pop_label!="N2" & n_alive>=20)
 
-library(rptR)
+
+
 library(lme4)
 
 # Variance phenotypes: model on the log scale
@@ -14,7 +17,7 @@ fit_repeatability <- function(dat, trait) {
   model_cols <- c(
     trait, "session_id", "population", "logD",
     "temperature", "rel_humidity",
-    "pop_label", "date_str")
+    "phenotyped_line_ID", "date_str")
   
   # Trait-specific complete cases
   d <- dat[complete.cases(dat[, model_cols]),
@@ -29,7 +32,7 @@ fit_repeatability <- function(dat, trait) {
   }
   
   # Model variables
-  d$pop_label  <- factor(d$pop_label)
+  d$phenotyped_line_ID  <- factor(d$phenotyped_line_ID)
   d$date_str   <- factor(d$date_str)
   d$session_id <- factor(d$session_id)
   d$population <- factor(d$population)
@@ -42,7 +45,7 @@ fit_repeatability <- function(dat, trait) {
   fit <- lmer(
     y ~ session_id + population +
       logD + temperature + rel_humidity +
-      (1 | pop_label) + (1 | date_str),
+      (1 | phenotyped_line_ID) + (1 | date_str),
     data = d,
     REML = TRUE
   )
@@ -50,7 +53,7 @@ fit_repeatability <- function(dat, trait) {
   # Variance components
   vc <- as.data.frame(VarCorr(fit))
   
-  V_line <- vc$vcov[vc$grp == "pop_label"]
+  V_line <- vc$vcov[vc$grp == "phenotyped_line_ID"]
   V_date <- vc$vcov[vc$grp == "date_str"]
   V_res  <- sigma(fit)^2
   
@@ -60,8 +63,8 @@ fit_repeatability <- function(dat, trait) {
   result <- data.frame(
     trait = trait,
     n_movies = nrow(d),
-    n_lines = nlevels(d$pop_label),
-    n_repeated_lines = sum(table(d$pop_label) >= 2),
+    n_lines = nlevels(d$phenotyped_line_ID),
+    n_repeated_lines = sum(table(d$phenotyped_line_ID) >= 2),
     n_dates = nlevels(d$date_str),
     V_line = V_line,
     V_date = V_date,
@@ -106,12 +109,12 @@ repeatability_table <- do.call(rbind, results)
 rownames(repeatability_table) <- NULL
 
 print(repeatability_table)
-write.table(repeatability_table,file="output/repeatability.txt",sep='\t',row.names=FALSE,quote=FALSE)
+write.table(repeatability_table,file="output/noLarge_repeatability.txt",sep='\t',row.names=FALSE,quote=FALSE)
 
 
 library(ggplot2)
 
-pdf("plots/Mean_variance_regression.pdf")
+pdf("plots/noLarge_Mean_variance_regression.pdf")
 ggplot(all_data_genotyped_NGM,
        aes(x = log(area.F), y = log(var_area.F))) +
   geom_point(alpha = 0.25) +
@@ -141,7 +144,7 @@ get_repeatability <- function(model) {
   
   vc <- as.data.frame(VarCorr(model))
   
-  V_line <- vc$vcov[vc$grp == "pop_label"]
+  V_line <- vc$vcov[vc$grp == "phenotyped_line_ID"]
   V_date <- vc$vcov[vc$grp == "date_str"]
   V_res  <- sigma(model)^2
   
@@ -237,7 +240,7 @@ repeatability_final <- merge(
 
 write.table(
   repeatability_final,
-  "output/repeatability_bootstrap.txt",
+  "output/noLarge_repeatability_bootstrap.txt",
   sep = "\t",
   quote = FALSE,
   row.names = FALSE
@@ -246,7 +249,7 @@ write.table(
 # Save complete bootstrap distributions
 saveRDS(
   boot_results,
-  "output/repeatability_bootstrap.rds"
+  "output/noLarge_repeatability_bootstrap.rds"
 )
 
 print(repeatability_final)
@@ -272,10 +275,10 @@ p <- ggplot(repeatability_final,
   ) +
   theme_classic(base_size = 12)
 
-print(p)
+# Plot saved below
 
 ggsave(
-  "plots/Repeatability_bootstrap.pdf",
+  "plots/noLarge_Repeatability_bootstrap.pdf",
   p,
   width = 8,
   height = 5
@@ -310,7 +313,7 @@ conditional_repeatability <- function(dat) {
     "area.F", "var_area.F",
     "session_id", "population", "logD",
     "temperature", "rel_humidity",
-    "pop_label", "date_str"
+    "phenotyped_line_ID", "date_str"
   )
   
   d <- dat[complete.cases(dat[, vars]), , drop = FALSE]
@@ -321,7 +324,7 @@ conditional_repeatability <- function(dat) {
   
   d$session_id <- factor(d$session_id)
   d$population <- factor(d$population)
-  d$pop_label  <- factor(d$pop_label)
+  d$phenotyped_line_ID  <- factor(d$phenotyped_line_ID)
   d$date_str   <- factor(d$date_str)
   
   for (v in c("logD", "temperature", "rel_humidity")) {
@@ -333,14 +336,14 @@ conditional_repeatability <- function(dat) {
     log_var ~ log_mean +
       session_id + population +
       logD + temperature + rel_humidity +
-      (1 | pop_label) + (1 | date_str),
+      (1 | phenotyped_line_ID) + (1 | date_str),
     data = d,
     REML = TRUE
   )
   
   vc <- as.data.frame(VarCorr(fit))
   
-  V_line <- vc$vcov[vc$grp == "pop_label"]
+  V_line <- vc$vcov[vc$grp == "phenotyped_line_ID"]
   V_date <- vc$vcov[vc$grp == "date_str"]
   V_res  <- sigma(fit)^2
   

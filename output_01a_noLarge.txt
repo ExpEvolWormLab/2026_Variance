@@ -1,0 +1,200 @@
+nohup: ignoring input
+         used (Mb) gc trigger (Mb) max used (Mb)
+Ncells 300467 16.1     707682 37.8   492918 26.4
+Vcells 521929  4.0    8388608 64.0  1973577 15.1
+Loading required package: Matrix
+   environment             trait n_movies n_lines n_repeated_lines n_dates
+1          NGM            area.F     2374    1039              911     303
+2          NGM        var_area.F     2374    1039              911     303
+3          NGM          CV2_area     2374    1039              911     303
+4          NGM weighted_var_area     2374    1039              911     303
+5          NGM   var_area.F.core     2374    1039              911     303
+6          NGM        area.F.var     2374    1039              911     303
+7         NaCl            area.F     1770     974              741     266
+8         NaCl        var_area.F     1770     974              741     266
+9         NaCl          CV2_area     1770     974              741     266
+10        NaCl weighted_var_area     1770     974              741     266
+11        NaCl   var_area.F.core     1770     974              741     266
+12        NaCl        area.F.var     1770     974              741     266
+         V_line       V_date   V_residual repeatability singular
+1  4.511159e-05 1.961934e-05 6.074451e-05     0.3595253    FALSE
+2  4.519420e-02 2.719835e-02 1.127354e-01     0.2441242    FALSE
+3  4.010047e-02 2.147227e-02 8.840711e-02     0.2673724    FALSE
+4  3.412588e-02 3.010931e-02 8.291753e-02     0.2319079    FALSE
+5  2.214080e-02 2.139183e-02 6.554564e-02     0.2029808    FALSE
+6  1.228018e-02 2.794167e-02 7.838696e-02     0.1035351    FALSE
+7  1.547873e-05 3.279995e-06 2.281166e-05     0.3723499    FALSE
+8  3.346838e-02 2.629263e-02 5.813248e-02     0.2838866    FALSE
+9  1.666870e-02 9.866834e-03 3.217605e-02     0.2839082    FALSE
+10 3.115963e-02 2.912417e-02 5.329405e-02     0.2743460    FALSE
+11 2.319710e-02 1.809815e-02 4.387712e-02     0.2723548    FALSE
+12 1.995055e-02 1.072604e-02 8.419410e-02     0.1736784    FALSE
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+null device 
+          1 
+
+Bootstrap: NGM_area.F 
+  environment  trait repeatability_boot  CI_lower  CI_upper n_successful
+1         NGM area.F          0.3595253 0.3164414 0.4049116         1000
+  n_failed n_fit_errors
+1        0            0
+
+Bootstrap: NGM_var_area.F 
+  environment      trait repeatability_boot  CI_lower  CI_upper n_successful
+1         NGM var_area.F          0.2441242 0.1959726 0.2937608         1000
+  n_failed n_fit_errors
+1        0            0
+
+Bootstrap: NGM_CV2_area 
+  environment    trait repeatability_boot  CI_lower  CI_upper n_successful
+1         NGM CV2_area          0.2673724 0.2195266 0.3138329         1000
+  n_failed n_fit_errors
+1        0            0
+
+Bootstrap: NGM_weighted_var_area 
+  environment             trait repeatability_boot  CI_lower  CI_upper
+1         NGM weighted_var_area          0.2319079 0.1907701 0.2753717
+  n_successful n_failed n_fit_errors
+1         1000        0            0
+
+Bootstrap: NGM_var_area.F.core 
+  environment           trait repeatability_boot  CI_lower  CI_upper
+1         NGM var_area.F.core          0.2029808 0.1598633 0.2468354
+  n_successful n_failed n_fit_errors
+1         1000        0            0
+
+Bootstrap: NGM_area.F.var 
+  environment      trait repeatability_boot   CI_lower  CI_upper n_successful
+1         NGM area.F.var          0.1035351 0.06583789 0.1454919         1000
+  n_failed n_fit_errors
+1        0            0
+
+Bootstrap: NaCl_area.F 
+  environment  trait repeatability_boot CI_lower  CI_upper n_successful
+1        NaCl area.F          0.3723499 0.310943 0.4242128         1000
+  n_failed n_fit_errors
+1        0            0
+
+Bootstrap: NaCl_var_area.F 
+  environment      trait repeatability_boot  CI_lower  CI_upper n_successful
+1        NaCl var_area.F          0.2838866 0.2302477 0.3391404         1000
+  n_failed n_fit_errors
+1        0            0
+
+Bootstrap: NaCl_CV2_area 
+  environment    trait repeatability_boot  CI_lower  CI_upper n_successful
+1        NaCl CV2_area          0.2839082 0.2210301 0.3417762         1000
+  n_failed n_fit_errors
+1        0            0
+
+Bootstrap: NaCl_weighted_var_area 
+  environment             trait repeatability_boot  CI_lower  CI_upper
+1        NaCl weighted_var_area           0.274346 0.2197207 0.3288099
+  n_successful n_failed n_fit_errors
+1         1000        0            0
+
+Bootstrap: NaCl_var_area.F.core 
+  environment           trait repeatability_boot  CI_lower  CI_upper
+1        NaCl var_area.F.core          0.2723548 0.2151676 0.3309989
+  n_successful n_failed n_fit_errors
+1         1000        0            0
+
+Bootstrap: NaCl_area.F.var 
+  environment      trait repeatability_boot  CI_lower  CI_upper n_successful
+1        NaCl area.F.var          0.1736784 0.1081454 0.2366029         1000
+  n_failed n_fit_errors
+1        0            0
+   environment             trait n_movies n_lines n_repeated_lines n_dates
+1          NGM            area.F     2374    1039              911     303
+2          NGM        var_area.F     2374    1039              911     303
+3          NGM          CV2_area     2374    1039              911     303
+4          NGM weighted_var_area     2374    1039              911     303
+5          NGM   var_area.F.core     2374    1039              911     303
+6          NGM        area.F.var     2374    1039              911     303
+7         NaCl            area.F     1770     974              741     266
+8         NaCl        var_area.F     1770     974              741     266
+9         NaCl          CV2_area     1770     974              741     266
+10        NaCl weighted_var_area     1770     974              741     266
+11        NaCl   var_area.F.core     1770     974              741     266
+12        NaCl        area.F.var     1770     974              741     266
+         V_line       V_date   V_residual repeatability singular
+1  4.511159e-05 1.961934e-05 6.074451e-05     0.3595253    FALSE
+2  4.519420e-02 2.719835e-02 1.127354e-01     0.2441242    FALSE
+3  4.010047e-02 2.147227e-02 8.840711e-02     0.2673724    FALSE
+4  3.412588e-02 3.010931e-02 8.291753e-02     0.2319079    FALSE
+5  2.214080e-02 2.139183e-02 6.554564e-02     0.2029808    FALSE
+6  1.228018e-02 2.794167e-02 7.838696e-02     0.1035351    FALSE
+7  1.547873e-05 3.279995e-06 2.281166e-05     0.3723499    FALSE
+8  3.346838e-02 2.629263e-02 5.813248e-02     0.2838866    FALSE
+9  1.666870e-02 9.866834e-03 3.217605e-02     0.2839082    FALSE
+10 3.115963e-02 2.912417e-02 5.329405e-02     0.2743460    FALSE
+11 2.319710e-02 1.809815e-02 4.387712e-02     0.2723548    FALSE
+12 1.995055e-02 1.072604e-02 8.419410e-02     0.1736784    FALSE
+   repeatability_boot   CI_lower  CI_upper n_successful n_failed n_fit_errors
+1           0.3595253 0.31644144 0.4049116         1000        0            0
+2           0.2441242 0.19597263 0.2937608         1000        0            0
+3           0.2673724 0.21952659 0.3138329         1000        0            0
+4           0.2319079 0.19077007 0.2753717         1000        0            0
+5           0.2029808 0.15986332 0.2468354         1000        0            0
+6           0.1035351 0.06583789 0.1454919         1000        0            0
+7           0.3723499 0.31094295 0.4242128         1000        0            0
+8           0.2838866 0.23024773 0.3391404         1000        0            0
+9           0.2839082 0.22103015 0.3417762         1000        0            0
+10          0.2743460 0.21972072 0.3288099         1000        0            0
+11          0.2723548 0.21516760 0.3309989         1000        0            0
+12          0.1736784 0.10814536 0.2366029         1000        0            0
+
+ NGM 
+
+Call:
+lm(formula = log(var_area.F) ~ log(area.F), data = d)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-1.48153 -0.28690  0.01106  0.28544  1.32210 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -3.73319    0.10018  -37.26   <2e-16 ***
+log(area.F)  1.88150    0.03885   48.43   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.4282 on 2372 degrees of freedom
+Multiple R-squared:  0.4972,	Adjusted R-squared:  0.497 
+F-statistic:  2346 on 1 and 2372 DF,  p-value: < 2.2e-16
+
+                2.5 %    97.5 %
+(Intercept) -3.929642 -3.536732
+log(area.F)  1.805320  1.957675
+
+ NaCl 
+
+Call:
+lm(formula = log(var_area.F) ~ log(area.F), data = d)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.92602 -0.15690  0.00705  0.17647  0.63512 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -1.33857    0.07774  -17.22   <2e-16 ***
+log(area.F)  2.65846    0.02668   99.63   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.255 on 1768 degrees of freedom
+Multiple R-squared:  0.8488,	Adjusted R-squared:  0.8487 
+F-statistic:  9925 on 1 and 1768 DF,  p-value: < 2.2e-16
+
+                2.5 %    97.5 %
+(Intercept) -1.491037 -1.186098
+log(area.F)  2.606124  2.710796
+     n_movies scaling_slope     V_line      V_date V_residual
+NGM      2374      1.431981 0.03565718 0.020225840 0.08620454
+NaCl     1770      2.271095 0.01674178 0.008367102 0.03216581
+     R_line_conditional singular
+NGM           0.2509521    FALSE
+NaCl          0.2923068    FALSE

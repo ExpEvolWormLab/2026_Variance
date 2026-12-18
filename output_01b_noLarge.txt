@@ -1,0 +1,128 @@
+nohup: ignoring input
+         used (Mb) gc trigger (Mb) max used (Mb)
+Ncells 300467 16.1     707682 37.8   492918 26.4
+Vcells 521929  4.0    8388608 64.0  1973577 15.1
+Loading required package: Matrix
+
+Processing: NGM_area.F 
+
+Processing: NGM_weighted_mean 
+
+Processing: NGM_mean_core 
+
+Processing: NGM_weighted_mean_core 
+
+Processing: NGM_length_mean 
+
+Processing: NGM_weighted.length_mean 
+
+Processing: NGM_length_mean_core 
+
+Processing: NGM_weighted.length_mean_core 
+
+Processing: NGM_width_mean 
+
+Processing: NGM_weighted.width_mean 
+
+Processing: NGM_width_mean_core 
+
+Processing: NGM_weighted.width_mean_core 
+
+Processing: NaCl_area.F 
+
+Processing: NaCl_weighted_mean 
+
+Processing: NaCl_mean_core 
+
+Processing: NaCl_weighted_mean_core 
+
+Processing: NaCl_length_mean 
+
+Processing: NaCl_weighted.length_mean 
+
+Processing: NaCl_length_mean_core 
+
+Processing: NaCl_weighted.length_mean_core 
+
+Processing: NaCl_width_mean 
+
+Processing: NaCl_weighted.width_mean 
+
+Processing: NaCl_width_mean_core 
+
+Processing: NaCl_weighted.width_mean_core 
+   environment                     trait n_movies n_lines n_repeated_lines
+1          NGM                    area.F     2374    1039              911
+2          NGM             weighted_mean     2374    1039              911
+3          NGM                 mean_core     2374    1039              911
+4          NGM        weighted_mean_core     2374    1039              911
+5          NGM               length_mean     2374    1039              911
+6          NGM      weighted.length_mean     2374    1039              911
+7          NGM          length_mean_core     2374    1039              911
+8          NGM weighted.length_mean_core     2374    1039              911
+9          NGM                width_mean     2374    1039              911
+10         NGM       weighted.width_mean     2374    1039              911
+11         NGM           width_mean_core     2374    1039              911
+12         NGM  weighted.width_mean_core     2374    1039              911
+13        NaCl                    area.F     1770     974              741
+14        NaCl             weighted_mean     1770     974              741
+15        NaCl                 mean_core     1770     974              741
+16        NaCl        weighted_mean_core     1770     974              741
+17        NaCl               length_mean     1770     974              741
+18        NaCl      weighted.length_mean     1770     974              741
+19        NaCl          length_mean_core     1770     974              741
+20        NaCl weighted.length_mean_core     1770     974              741
+21        NaCl                width_mean     1770     974              741
+22        NaCl       weighted.width_mean     1770     974              741
+23        NaCl           width_mean_core     1770     974              741
+24        NaCl  weighted.width_mean_core     1770     974              741
+   n_dates       V_line       V_date   V_residual repeatability  CI_lower
+1      303 4.511159e-05 1.961934e-05 6.074451e-05     0.3595253 0.3166702
+2      303 3.851746e-05 2.073386e-05 5.465486e-05     0.3381508 0.2956456
+3      303 4.671678e-05 2.148060e-05 6.994419e-05     0.3381805 0.2938672
+4      303 4.030728e-05 2.212135e-05 5.853507e-05     0.3332180 0.2885607
+5      303 1.957262e-03 6.487291e-04 2.500435e-03     0.3832939 0.3405057
+6      303 1.756645e-03 5.968241e-04 2.239747e-03     0.3824434 0.3370795
+7      303 1.989444e-03 6.351139e-04 2.731285e-03     0.3714529 0.3218917
+8      303 1.809134e-03 5.981253e-04 2.362007e-03     0.3793318 0.3320495
+9      303 1.605035e-05 1.792117e-05 2.659217e-05     0.2650160 0.2214930
+10     303 1.283574e-05 2.030816e-05 2.436803e-05     0.2231840 0.1840492
+11     303 1.607594e-05 1.948036e-05 3.118306e-05     0.2408765 0.2031173
+12     303 1.343104e-05 2.131215e-05 2.612480e-05     0.2206585 0.1836453
+13     266 1.547873e-05 3.279995e-06 2.281166e-05     0.3723499 0.3146978
+14     266 1.249202e-05 3.889619e-06 2.045805e-05     0.3390913 0.2795967
+15     266 1.702682e-05 4.452490e-06 2.513751e-05     0.3652506 0.3087339
+16     266 1.396711e-05 4.667003e-06 2.221061e-05     0.3419563 0.2806040
+17     266 7.714601e-04 1.734953e-04 9.811186e-04     0.4005350 0.3413903
+18     266 6.499282e-04 1.578942e-04 8.739357e-04     0.3864576 0.3268535
+19     266 8.494687e-04 1.884964e-04 1.072677e-03     0.4024693 0.3435784
+20     266 7.162971e-04 1.691306e-04 9.513848e-04     0.3899675 0.3338791
+21     266 8.010348e-06 8.064660e-06 1.462642e-05     0.2609113 0.2050212
+22     266 6.162017e-06 8.841505e-06 1.309106e-05     0.2193311 0.1667595
+23     266 8.444942e-06 9.239912e-06 1.604995e-05     0.2503332 0.1971888
+24     266 6.697421e-06 9.528943e-06 1.390570e-05     0.2222689 0.1699843
+    CI_upper n_successful n_failed singular
+1  0.4098130         1000        0    FALSE
+2  0.3825426         1000        0    FALSE
+3  0.3798343         1000        0    FALSE
+4  0.3781982         1000        0    FALSE
+5  0.4295056         1000        0    FALSE
+6  0.4279677         1000        0    FALSE
+7  0.4155526         1000        0    FALSE
+8  0.4250973         1000        0    FALSE
+9  0.3052729         1000        0    FALSE
+10 0.2634600         1000        0    FALSE
+11 0.2819047         1000        0    FALSE
+12 0.2626302         1000        0    FALSE
+13 0.4311363         1000        0    FALSE
+14 0.3929059         1000        0    FALSE
+15 0.4251072         1000        0    FALSE
+16 0.3992006         1000        0    FALSE
+17 0.4546616         1000        0    FALSE
+18 0.4421466         1000        0    FALSE
+19 0.4544078         1000        0    FALSE
+20 0.4466653         1000        0    FALSE
+21 0.3145286         1000        0    FALSE
+22 0.2718263         1000        0    FALSE
+23 0.3041705         1000        0    FALSE
+24 0.2748130         1000        0    FALSE
