@@ -2,7 +2,7 @@ rm(list=ls());gc()
 library(data.table)
 library(AGHmatrix)
 library(vcfR)
-source("code_filtered/track_selection_postXGB.R")
+source("code_filtered_postXGB/track_selection_postXGB.R")
 
 for(folder in c("output","RData","plots")) dir.create(folder,showWarnings=FALSE)
 stan_file=Sys.getenv("CEMEE_HEADER",unset="/kingdoms/gev/workspace3/locomotion_behavior/all_data_for_Stan/Final_estimates_July2024_with_lst_v3.txt")
