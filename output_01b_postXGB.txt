@@ -1,0 +1,46 @@
+         used (Mb) gc trigger (Mb) max used (Mb)
+Ncells 300467 16.1     707682 37.8   492918 26.4
+Vcells 521929  4.0    8388608 64.0  1973577 15.1
+Loading required package: Matrix
+
+Processing: NGM_area.F 
+
+Processing: NGM_weighted_mean 
+
+Processing: NGM_mean_core 
+
+Processing: NGM_weighted_mean_core 
+
+Processing: NGM_length_mean 
+
+Processing: NGM_weighted.length_mean 
+
+Processing: NGM_length_mean_core 
+
+Processing: NGM_weighted.length_mean_core 
+
+Processing: NGM_width_mean 
+
+Processing: NGM_weighted.width_mean 
+
+Processing: NGM_width_mean_core 
+
+Processing: NGM_weighted.width_mean_core 
+
+Processing: NaCl_area.F 
+
+Processing: NaCl_weighted_mean 
+
+Processing: NaCl_mean_core 
+
+Processing: NaCl_weighted_mean_core 
+
+Processing: NaCl_length_mean 
+
+Processing: NaCl_weighted.length_mean 
+
+Processing: NaCl_length_mean_core 
+
+Processing: NaCl_weighted.length_mean_core 
+
+Processing: NaCl_width_mean 
